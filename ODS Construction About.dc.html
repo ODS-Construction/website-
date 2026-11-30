@@ -96,7 +96,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="display:flex; flex-direction:column; justify-content:center; gap:28px; padding:clamp(64px, 8vw, 96px) clamp(32px, 5vw, 80px) 64px max(24px, calc((100vw - 1240px) / 2)); box-sizing:border-box">
       <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.7)">Who we are</span>
       <h1 style="margin:0; font:800 clamp(40px, 5.5vw, 76px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Twenty‑six years on this island</h1>
-      <p style="margin:0; max-width:460px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">A family-run builder in Palmetto Point. Our own crews build the core of every job, and the owner is on site.</p>
+      <p style="margin:0; max-width:460px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">A family-run builder in Palmetto Point. The owner is on site.</p>
     </div>
   </div>
 </section>
@@ -113,9 +113,8 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Who we are</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Family-run, building the length of Eleuthera: new homes, renovations, additions, pools, roofs and docks.</p>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Most of our clients are American, British and European owners, often thousands of miles away. That shapes how we run a job more than anything else.</p>
-      </div>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Family-run, building the length of Eleuthera.</p>
+        </div>
     </div>
   </div>
 </section>
@@ -126,63 +125,12 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">We do the work ourselves</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Our own crews do the concrete and block, framing, roofing, tile and finish carpentry. Electrical, plumbing, air conditioning and windows go to specialist trades we've worked with for years and manage as part of our team.</p>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">That's why our schedules hold. The sequence is ours to control, and one company answers for the result.</p>
-      </div>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Our own crews build the core of every job. Specialist trades handle the rest, under our supervision.</p>
+        </div>
     </div>
   </div>
   <div style="max-width:1240px; margin:96px auto 0; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px">
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <sc-for list="{{ accSelf }}" as="r" hint-placeholder-count="3">
-        <li style="border-top:1.5px solid #10264A">
-          <button type="button" id="btn-{{ r.id }}" aria-expanded="{{ r.open }}" aria-controls="panel-{{ r.id }}" onClick="{{ r.toggle }}" style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:24px; padding:28px 0; background:none; border:none; cursor:pointer; text-align:left; font:800 19px/1.3 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#10264A">
-            <span style="text-wrap:pretty">{{ r.t }}</span>
-            <span aria-hidden="true" style="position:relative; width:24px; height:24px; flex:none; transition:transform 300ms ease; transform: {{ r.rot }}">
-              <span style="position:absolute; left:0; top:11px; width:24px; height:2px; background:#10264A"></span>
-              <span style="position:absolute; left:11px; top:0; width:2px; height:24px; background:#10264A"></span>
-            </span>
-          </button>
-          <div id="panel-{{ r.id }}" role="region" aria-labelledby="btn-{{ r.id }}" style="display:grid; grid-template-rows: {{ r.rows }}; transition:grid-template-rows 300ms ease">
-            <div style="overflow:hidden; min-height:0">
-              <p style="margin:0; padding:0 48px 24px 0; max-width:780px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">{{ r.b }}</p>
-            </div>
-          </div>
-        </li>
-      </sc-for>
-    </ul>
-  </div>
-</section>
-
-<!-- 5 BLOCK 03 · Building here (text left / image right) -->
-<section id="building-here" data-screen-label="03 What twenty-six years here teaches you" style="padding:0 0 clamp(72px, 9vw, 140px)">
-  <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 24px">
-    <div style="min-width:0">
-      <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
-        <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">What twenty‑six years here teaches you</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Which sites take a truck and which take a barge. How long a container takes out of Miami. Which suppliers deliver. Where the rock starts.</p>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">It's unglamorous, and it's the difference between a schedule you can plan a flight around and one that keeps slipping.</p>
-      </div>
-    </div>
-  </div>
-  <div style="max-width:1240px; margin:96px auto 0; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px">
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <sc-for list="{{ accIsland }}" as="r" hint-placeholder-count="3">
-        <li style="border-top:1.5px solid #10264A">
-          <button type="button" id="btn-{{ r.id }}" aria-expanded="{{ r.open }}" aria-controls="panel-{{ r.id }}" onClick="{{ r.toggle }}" style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:24px; padding:28px 0; background:none; border:none; cursor:pointer; text-align:left; font:800 19px/1.3 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#10264A">
-            <span style="text-wrap:pretty">{{ r.t }}</span>
-            <span aria-hidden="true" style="position:relative; width:24px; height:24px; flex:none; transition:transform 300ms ease; transform: {{ r.rot }}">
-              <span style="position:absolute; left:0; top:11px; width:24px; height:2px; background:#10264A"></span>
-              <span style="position:absolute; left:11px; top:0; width:2px; height:24px; background:#10264A"></span>
-            </span>
-          </button>
-          <div id="panel-{{ r.id }}" role="region" aria-labelledby="btn-{{ r.id }}" style="display:grid; grid-template-rows: {{ r.rows }}; transition:grid-template-rows 300ms ease">
-            <div style="overflow:hidden; min-height:0">
-              <p style="margin:0; padding:0 48px 24px 0; max-width:780px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">{{ r.b }}</p>
-            </div>
-          </div>
-        </li>
-      </sc-for>
-    </ul>
+    
   </div>
 </section>
 
@@ -192,7 +140,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center">
       <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#7A828C">The team</span>
       <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Who you'll be dealing with</h2>
-      <p style="margin:0; max-width:720px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">A small team, each with a defined job. You won't be handed between account managers.</p>
+      <p style="margin:0; max-width:720px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">A small team. You won't be handed around.</p>
     </div>
     <ul style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns: {{ teamCols }}; gap:clamp(32px, 3vw, 40px)">
       <li id="wallace-sineus" style="display:flex; flex-direction:column; gap:14px; border-top:1.5px solid #10264A; padding-top:24px">
@@ -203,7 +151,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
           <h3 style="margin:0; font:800 22px/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Wallace Sineus</h3>
           <p style="margin:0; font:400 15px/1.4 Inter, system-ui, sans-serif; color:#7A828C">Owner</p>
         </div>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Runs the estimates and the commercial side, and is on site through the build. Has built on this island his whole working life.</p>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Estimates and the commercial side. On site through the build.</p>
       </li>
       <li id="omar-sineus" style="display:flex; flex-direction:column; gap:14px; border-top:1.5px solid #10264A; padding-top:24px">
         <sc-if value="{{ showPortraits }}" hint-placeholder-val="{{ false }}">
@@ -213,7 +161,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
           <h3 style="margin:0; font:800 22px/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Omar Sineus</h3>
           <p style="margin:0; font:400 15px/1.4 Inter, system-ui, sans-serif; color:#7A828C">Owner</p>
         </div>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Runs the programme and the trades day to day, and works alongside Wallace on pricing.</p>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Runs the programme and the trades day to day.</p>
       </li>
       <li id="jay-sineus" style="display:flex; flex-direction:column; gap:14px; border-top:1.5px solid #10264A; padding-top:24px">
         <sc-if value="{{ showPortraits }}" hint-placeholder-val="{{ false }}">
@@ -223,7 +171,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
           <h3 style="margin:0; font:800 22px/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Wallace "Jay" Sineus Jr.</h3>
           <p style="margin:0; font:400 15px/1.4 Inter, system-ui, sans-serif; color:#7A828C">Site Supervisor</p>
         </div>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Supervises the crews on site and handles the labour side of every job.</p>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Supervises the crews on site.</p>
       </li>
       <li id="lamar-sineus" style="display:flex; flex-direction:column; gap:14px; border-top:1.5px solid #10264A; padding-top:24px">
         <sc-if value="{{ showPortraits }}" hint-placeholder-val="{{ false }}">
@@ -233,7 +181,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
           <h3 style="margin:0; font:800 22px/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Lamar Sineus</h3>
           <p style="margin:0; font:400 15px/1.4 Inter, system-ui, sans-serif; color:#7A828C">Operations</p>
         </div>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Runs the office: client correspondence, documentation, and keeping the paper trail straight.</p>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Runs the office and keeps the paper trail straight.</p>
       </li>
     </ul>
   </div>
@@ -253,23 +201,6 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
 </section>
 </sc-if>
 
-<!-- 7 WHAT YOU CAN EXPECT -->
-<section id="expect" data-screen-label="What you can expect" style="padding:0 0 clamp(72px, 9vw, 140px)">
-  <div data-reveal="1" style="max-width:900px; margin:0 auto; box-sizing:border-box; padding:0 24px; display:flex; flex-direction:column; gap:48px">
-    <div style="display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center">
-      <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#7A828C">How we work with you</span>
-      <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">What you can expect from us</h2>
-    </div>
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">A straight answer about cost, including the parts most contractors leave out</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">A written scope, so you know what you are and aren't buying</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">A call before the work happens, not an invoice after it</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">The same team from the first site walk to the last punch item</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">An honest no when a job isn't right for us, or the timing isn't real</li>
-    </ul>
-  </div>
-</section>
-
 <!-- 8 FINAL CTA -->
 <section data-screen-label="Final CTA" style="position:relative; background:#10264A; overflow:hidden">
   <!-- Structural section through the work ODS actually builds: concrete pool shell and
@@ -281,7 +212,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
   <div style="position:relative; max-width:1240px; margin:0 auto; box-sizing:border-box; padding:clamp(96px, 12vw, 180px) clamp(24px, calc((100vw - 1280px) * 1000), 180px) clamp(96px, 12vw, 180px) 24px; display:flex; align-items:center; justify-content:space-between; gap:48px; flex-wrap:wrap">
     <div style="display:flex; flex-direction:column; gap:24px; max-width:640px">
       <h2 style="margin:0; font:800 clamp(36px, 5vw, 72px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Let's talk about your project.</h2>
-      <p style="margin:0; max-width:560px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">Bring your site, your plans, or just an idea. The visit and estimate are free.</p>
+      <p style="margin:0; max-width:560px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">Bring your site, your plans, or just an idea.</p>
     </div>
     <div style="display:flex; flex-direction:column; align-items:flex-start; gap:20px">
       <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#FFFFFF; color:#10264A">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>

@@ -94,7 +94,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
   <div style="display:grid; grid-template-columns: {{ splitCols }}; min-height:max(480px, 55vh)">
     <div style="display:flex; flex-direction:column; justify-content:center; gap:28px; padding:clamp(64px, 8vw, 96px) clamp(32px, 5vw, 80px) clamp(64px, 8vw, 96px) max(24px, calc((100vw - 1240px) / 2)); box-sizing:border-box">
       <h1 style="margin:0; font:800 clamp(40px, 5.5vw, 76px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF">Our Services</h1>
-      <p style="margin:0; max-width:460px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">New homes, renovations, additions, pools, roofs and docks across Eleuthera. One contractor, from the first site walk to the final walkthrough.</p>
+      <p style="margin:0; max-width:460px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">New homes, renovations, additions and pools across Eleuthera.</p>
     </div>
   </div>
 </section>
@@ -111,29 +111,12 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">New Home Construction</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Foundation to handover, built for hurricanes and salt, and planned around the shipping schedule.</p>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Foundation to handover, built for hurricanes and salt.</p>
       </div>
     </div>
   </div>
   <div style="max-width:1240px; margin:96px auto 0; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px">
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <sc-for list="{{ accNew }}" as="r" hint-placeholder-count="4">
-        <li style="border-top:1.5px solid #10264A">
-          <button type="button" id="btn-{{ r.id }}" aria-expanded="{{ r.open }}" aria-controls="panel-{{ r.id }}" onClick="{{ r.toggle }}" style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:24px; padding:28px 0; background:none; border:none; cursor:pointer; text-align:left; font:800 19px/1.3 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#10264A">
-            <span style="text-wrap:pretty">{{ r.t }}</span>
-            <span aria-hidden="true" style="position:relative; width:24px; height:24px; flex:none; transition:transform 300ms ease; transform: {{ r.rot }}">
-              <span style="position:absolute; left:0; top:11px; width:24px; height:2px; background:#10264A"></span>
-              <span style="position:absolute; left:11px; top:0; width:2px; height:24px; background:#10264A"></span>
-            </span>
-          </button>
-          <div id="panel-{{ r.id }}" role="region" aria-labelledby="btn-{{ r.id }}" style="display:grid; grid-template-rows: {{ r.rows }}; transition:grid-template-rows 300ms ease">
-            <div style="overflow:hidden; min-height:0">
-              <p style="margin:0; padding:0 48px 24px 0; max-width:780px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">{{ r.b }}</p>
-            </div>
-          </div>
-        </li>
-      </sc-for>
-    </ul>
+    
   </div>
 </section>
 
@@ -143,29 +126,12 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Renovations &amp; Remodels</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Building around a house that doesn't always match its drawings. We photograph everything before the first wall opens, so what we find becomes a documented change with a number on it.</p>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">We document what's behind the wall before it comes out.</p>
       </div>
     </div>
   </div>
   <div style="max-width:1240px; margin:96px auto 0; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px">
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <sc-for list="{{ accReno }}" as="r" hint-placeholder-count="3">
-        <li style="border-top:1.5px solid #10264A">
-          <button type="button" id="btn-{{ r.id }}" aria-expanded="{{ r.open }}" aria-controls="panel-{{ r.id }}" onClick="{{ r.toggle }}" style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:24px; padding:28px 0; background:none; border:none; cursor:pointer; text-align:left; font:800 19px/1.3 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#10264A">
-            <span style="text-wrap:pretty">{{ r.t }}</span>
-            <span aria-hidden="true" style="position:relative; width:24px; height:24px; flex:none; transition:transform 300ms ease; transform: {{ r.rot }}">
-              <span style="position:absolute; left:0; top:11px; width:24px; height:2px; background:#10264A"></span>
-              <span style="position:absolute; left:11px; top:0; width:2px; height:24px; background:#10264A"></span>
-            </span>
-          </button>
-          <div id="panel-{{ r.id }}" role="region" aria-labelledby="btn-{{ r.id }}" style="display:grid; grid-template-rows: {{ r.rows }}; transition:grid-template-rows 300ms ease">
-            <div style="overflow:hidden; min-height:0">
-              <p style="margin:0; padding:0 48px 24px 0; max-width:780px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">{{ r.b }}</p>
-            </div>
-          </div>
-        </li>
-      </sc-for>
-    </ul>
+    
   </div>
 </section>
 
@@ -175,29 +141,12 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Additions &amp; Extensions</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">An addition done well doesn't read as one. Matched roofline and finishes, tied into the old structure so it behaves as one building in a storm.</p>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Matched to the original, so it doesn't read as an addition.</p>
       </div>
     </div>
   </div>
   <div style="max-width:1240px; margin:96px auto 0; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px">
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <sc-for list="{{ accAdd }}" as="r" hint-placeholder-count="3">
-        <li style="border-top:1.5px solid #10264A">
-          <button type="button" id="btn-{{ r.id }}" aria-expanded="{{ r.open }}" aria-controls="panel-{{ r.id }}" onClick="{{ r.toggle }}" style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:24px; padding:28px 0; background:none; border:none; cursor:pointer; text-align:left; font:800 19px/1.3 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#10264A">
-            <span style="text-wrap:pretty">{{ r.t }}</span>
-            <span aria-hidden="true" style="position:relative; width:24px; height:24px; flex:none; transition:transform 300ms ease; transform: {{ r.rot }}">
-              <span style="position:absolute; left:0; top:11px; width:24px; height:2px; background:#10264A"></span>
-              <span style="position:absolute; left:11px; top:0; width:2px; height:24px; background:#10264A"></span>
-            </span>
-          </button>
-          <div id="panel-{{ r.id }}" role="region" aria-labelledby="btn-{{ r.id }}" style="display:grid; grid-template-rows: {{ r.rows }}; transition:grid-template-rows 300ms ease">
-            <div style="overflow:hidden; min-height:0">
-              <p style="margin:0; padding:0 48px 24px 0; max-width:780px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">{{ r.b }}</p>
-            </div>
-          </div>
-        </li>
-      </sc-for>
-    </ul>
+    
   </div>
 </section>
 
@@ -207,29 +156,12 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Swimming Pool Construction</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Concrete pools, excavated, reinforced and formed on site. Shaped to your site, and built to last thirty years.</p>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Concrete pools, formed on site and shaped to your land.</p>
       </div>
     </div>
   </div>
   <div style="max-width:1240px; margin:96px auto 0; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px">
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <sc-for list="{{ accPool }}" as="r" hint-placeholder-count="3">
-        <li style="border-top:1.5px solid #10264A">
-          <button type="button" id="btn-{{ r.id }}" aria-expanded="{{ r.open }}" aria-controls="panel-{{ r.id }}" onClick="{{ r.toggle }}" style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:24px; padding:28px 0; background:none; border:none; cursor:pointer; text-align:left; font:800 19px/1.3 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#10264A">
-            <span style="text-wrap:pretty">{{ r.t }}</span>
-            <span aria-hidden="true" style="position:relative; width:24px; height:24px; flex:none; transition:transform 300ms ease; transform: {{ r.rot }}">
-              <span style="position:absolute; left:0; top:11px; width:24px; height:2px; background:#10264A"></span>
-              <span style="position:absolute; left:11px; top:0; width:2px; height:24px; background:#10264A"></span>
-            </span>
-          </button>
-          <div id="panel-{{ r.id }}" role="region" aria-labelledby="btn-{{ r.id }}" style="display:grid; grid-template-rows: {{ r.rows }}; transition:grid-template-rows 300ms ease">
-            <div style="overflow:hidden; min-height:0">
-              <p style="margin:0; padding:0 48px 24px 0; max-width:780px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">{{ r.b }}</p>
-            </div>
-          </div>
-        </li>
-      </sc-for>
-    </ul>
+    
   </div>
 </section>
 
@@ -239,37 +171,11 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
     <div style="min-width:0">
       <div style="max-width: {{ textMax }}; display:flex; flex-direction:column; gap:28px; align-items:flex-start">
         <h2 style="margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Roofing, Docks &amp; Specialty Trades</h2>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Full roof replacement, including standing seam metal. Private docks and waterfront structures. And our own crews do tile, stone, countertop finishing and finish carpentry.</p>
-        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Don't see what you need? Call and ask. We'll tell you honestly if it's work we should be doing.</p>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Roof replacement, docks and waterfront structures, tile, stone and finish carpentry.</p>
+        <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Don't see it? Call and ask.</p>
         <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A; margin-top:4px" style-hover="background:#10264A; color:#FFFFFF">Talk to us about your project <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- 8 WHAT EVERY JOB INCLUDES -->
-<section id="as-standard" data-screen-label="As standard" style="padding:0 0 clamp(72px, 9vw, 140px)">
-  <div data-reveal="1" style="max-width:900px; margin:0 auto; box-sizing:border-box; padding:0 24px; display:flex; flex-direction:column; gap:48px">
-    <div style="display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center">
-      <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#7A828C">As standard</span>
-      <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">What comes with every job</h2>
-    </div>
-    <ul style="list-style:none; margin:0; padding:0; border-bottom:1.5px solid #10264A">
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">A written estimate, with the scope and the exclusions set out</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">Imported materials costed delivered to your site</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">A named point of contact from first walk to final handover</li>
-            <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">Any change documented and priced before the work is done</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">A punch-list walkthrough before we call it finished</li>
-      <li style="border-top:1.5px solid #10264A; padding:24px 0; font:600 19px/1.4 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.01em; color:#101820; text-wrap:pretty">Handover documentation and equipment manuals</li>
-    </ul>
-  </div>
-</section>
-
-<!-- 9 WHAT WE DON'T TAKE ON -->
-<section id="not-for-us" data-screen-label="What we don't take on" style="background:#EFF2F4; padding:clamp(72px, 7vw, 100px) 24px">
-  <div data-reveal="1" style="max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:28px; text-align:center">
-    <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">What we don't take on</h2>
-    <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">We don't do architectural design or engineering. We work from your architect's drawings, or recommend someone. We don't build outside The Bahamas, and we'll turn down a job if the timeline isn't realistic.</p>
   </div>
 </section>
 
@@ -284,7 +190,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
   <div style="position:relative; max-width:1240px; margin:0 auto; box-sizing:border-box; padding:clamp(96px, 12vw, 180px) clamp(24px, calc((100vw - 1280px) * 1000), 180px) clamp(96px, 12vw, 180px) 24px; display:flex; align-items:center; justify-content:space-between; gap:48px; flex-wrap:wrap">
     <div style="display:flex; flex-direction:column; gap:24px; max-width:640px">
       <h2 style="margin:0; font:800 clamp(36px, 5vw, 72px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Bring your site, your plans, or just an idea.</h2>
-      <p style="margin:0; max-width:560px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">Tell us what you're thinking about. We'll walk the property with you, free.</p>
+      <p style="margin:0; max-width:560px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">We'll walk the property with you, free.</p>
     </div>
     <div style="display:flex; flex-direction:column; align-items:flex-start; gap:20px">
       <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#FFFFFF; color:#10264A">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
