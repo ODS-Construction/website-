@@ -32,24 +32,23 @@ a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
 input::placeholder, textarea::placeholder { color: #7A828C; }
-.hero { position: relative; min-height: max(720px, calc(100vh - 88px)); display: flex; align-items: center; background: #10264A; overflow: hidden; }
+.hero { position: relative; min-height: max(720px, calc(100vh - 88px)); display: flex; align-items: center; background: #14171D; overflow: hidden; }
 .hero-copy { padding: 120px clamp(24px, calc((100vw - 1280px) * 1000), 180px) 120px 24px; }
-.hero-photo { position: absolute; inset: 0; pointer-events: none; }
-.hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 78% 50%; }
-.hero-photo::after { content: ""; position: absolute; inset: 0; }
-.hero-tag { position: absolute; z-index: 1; right: 200px; bottom: 32px; padding: 6px 10px; border-radius: 2px; background: rgba(16,38,74,0.72); color: #FFFFFF; font: 600 12px/1.2 Inter, system-ui, sans-serif; letter-spacing: 0.04em; }
-/* Navy is multiplied into the photo so it deepens instead of going grey. */
-.hero-photo { left: 18%; }
-.hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #10264A 0%, #1B3868 30%, #6F86AD 52%, #FFFFFF 74%); mix-blend-mode: multiply; }
-.hero-photo::after { z-index: 1; background: linear-gradient(90deg, #10264A 0%, rgba(16,38,74,0.78) 14%, rgba(16,38,74,0.4) 34%, rgba(16,38,74,0) 60%); }
+.hero-photo { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+/* Wider than the hero so the house sits to the right of the headline. */
+.hero-photo img { display: block; width: 124%; max-width: none; height: 100%; object-fit: cover; object-position: 30% 60%; }
+/* Soft neutral shadow behind the text: multiply keeps the photo's color. */
+.hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #5A5D65 0%, #6C6F77 42%, #A9ABB1 57%, #FFFFFF 78%); mix-blend-mode: multiply; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(14,16,20,0.5) 0%, rgba(14,16,20,0.4) 44%, rgba(14,16,20,0) 72%); }
+.hero-tag { position: absolute; z-index: 1; right: 200px; bottom: 32px; padding: 6px 10px; border-radius: 2px; background: rgba(14,16,20,0.66); color: #FFFFFF; font: 600 12px/1.2 Inter, system-ui, sans-serif; letter-spacing: 0.04em; }
 @media (max-width: 1199px) { .hero-copy h1 { max-width: 9em; } }
 @media (max-width: 1023px) { .hero-tag { right: 24px; } }
 @media (max-width: 899px) {
   .hero { flex-direction: column; align-items: stretch; min-height: 0; }
   .hero-photo { position: relative; inset: auto; flex: none; height: clamp(260px, 42vh, 440px); }
-  .hero-photo img { object-position: 50% 46%; }
+  .hero-photo img { width: 100%; object-position: 50% 46%; }
   .hero-photo::before { display: none; }
-  .hero-photo::after { background: linear-gradient(180deg, rgba(16,38,74,0) 62%, #10264A 100%); }
+  .hero-photo::after { background: linear-gradient(180deg, rgba(20,23,29,0) 62%, #14171D 100%); }
   .hero-copy { padding: 24px 24px 64px; }
   .hero-tag { top: 16px; right: 16px; bottom: auto; }
 }
