@@ -40,17 +40,15 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
 /* Soft neutral shadow behind the text: multiply keeps the photo's color. */
 .hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #5A5D65 0%, #6C6F77 42%, #A9ABB1 57%, #FFFFFF 78%); mix-blend-mode: multiply; }
 .hero-photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(14,16,20,0.5) 0%, rgba(14,16,20,0.4) 44%, rgba(14,16,20,0) 72%); }
-.hero-tag { position: absolute; z-index: 1; right: 200px; bottom: 32px; padding: 6px 10px; border-radius: 2px; background: rgba(14,16,20,0.66); color: #FFFFFF; font: 600 12px/1.2 Inter, system-ui, sans-serif; letter-spacing: 0.04em; }
+.hero-tag { position: absolute; z-index: 1; left: max(24px, calc(50% - 596px)); bottom: 28px; color: rgba(255,255,255,0.72); font: 500 12px/1.4 Inter, system-ui, sans-serif; }
 @media (max-width: 1199px) { .hero-copy h1 { max-width: 9em; } }
-@media (max-width: 1023px) { .hero-tag { right: 24px; } }
 @media (max-width: 899px) {
   .hero { flex-direction: column; align-items: stretch; min-height: 0; }
   .hero-photo { position: relative; inset: auto; flex: none; height: clamp(260px, 42vh, 440px); }
   .hero-photo img { width: 100%; object-position: 50% 46%; }
   .hero-photo::before { display: none; }
   .hero-photo::after { background: linear-gradient(180deg, rgba(20,23,29,0) 62%, #14171D 100%); }
-  .hero-copy { padding: 24px 24px 64px; }
-  .hero-tag { top: 16px; right: 16px; bottom: auto; }
+  .hero-copy { padding: 24px 24px 80px; }
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","@id":"https://www.odsconstruction.com/#organization","url":"https://www.odsconstruction.com","email":"info@odsconstruction.com","name":"ODS Construction","slogan":"Your Vision, Built Right.","telephone":"+1-242-470-8131","foundingDate":"2000","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"17:00"},"address":{"@type":"PostalAddress","streetAddress":"Dry Hill Rd","addressLocality":"Palmetto Point","addressRegion":"Eleuthera","addressCountry":"BS"},"areaServed":["Eleuthera","Governors Harbour","Palmetto Point","Windermere Island","Rock Sound","Tarpum Bay","Hatchet Bay","Gregory Town","Harbour Island"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom home construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Renovations and remodels"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Additions and extensions"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Swimming pool construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Roof replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Docks and waterfront structures"}}]}}</script>
@@ -117,7 +115,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
       <img src="/images/hero-desktop.webp" width="2400" height="1351" alt="Design rendering of an ODS hillside home in Eleuthera, with white stucco walls and wood soffits" fetchpriority="high">
     </picture>
   </div>
-  <span class="hero-tag">Design rendering</span>
+  <span class="hero-tag">Rendering of an ODS build in progress, Eleuthera</span>
   <div class="hero-copy" style="position:relative; z-index:1; max-width:1240px; width:100%; margin:0 auto; box-sizing:border-box; pointer-events:none">
     <div style="max-width:760px; display:flex; flex-direction:column; align-items:flex-start; gap:32px; pointer-events:auto">
       <h1 style="margin:0; font:800 clamp(40px, 6vw, 84px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Your island. Your vision. Built right.</h1>
