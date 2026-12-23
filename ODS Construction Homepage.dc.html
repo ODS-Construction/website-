@@ -53,15 +53,18 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 @keyframes heroSettle { from { transform: scale(1.06); } to { transform: none; } }
 @keyframes heroRise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
 @media (max-width: 899px) {
-  .hero { align-items: flex-end; }
-  .hero-photo img { width: 100%; object-position: 34% 50%; }
+  .hero { height: auto; min-height: 100vh; min-height: 100svh; flex-direction: column; align-items: stretch; }
+  .hero-photo { position: relative; inset: auto; flex: 1 0 auto; height: 54vh; height: 54svh; min-height: 330px; }
+  .hero-photo img { position: absolute; inset: 0; width: 100%; object-position: 50% 30%; }
   .hero-photo::before { display: none; }
-  .hero-photo::after { background: linear-gradient(180deg, rgba(9,22,46,0.42) 0%, rgba(9,22,46,0) 18%, rgba(9,22,46,0) 26%, rgba(9,22,46,0.68) 48%, rgba(9,22,46,0.92) 70%); }
-  .hero-copy { padding: 0 24px 72px; }
+  .hero-photo::after { background: linear-gradient(180deg, rgba(9,22,46,0.4) 0%, rgba(9,22,46,0) 24%, rgba(16,38,74,0) 62%, #10264A 100%); }
+  .hero-copy { margin-top: -28px !important; padding: 0 24px 68px; }
+  .hero-copy > div { gap: 20px !important; }
   .half { grid-template-columns: 1fr; min-height: 0; }
   .half-text { padding: 88px 20px 40px; min-height: 70vh; }
   .half-text h2 { text-align: left; align-self: flex-start; }
 }
+@media (max-width: 899px) and (max-height: 779px) { .hero { position: relative; } }
 @media (prefers-reduced-motion: reduce) { .hero-photo img, .hero-copy { animation: none; } }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","@id":"https://www.odsconstruction.com/#organization","url":"https://www.odsconstruction.com","email":"info@odsconstruction.com","name":"ODS Construction","slogan":"Your Vision, Built Right.","telephone":"+1-242-470-8131","foundingDate":"2000","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"17:00"},"address":{"@type":"PostalAddress","streetAddress":"Dry Hill Rd","addressLocality":"Palmetto Point","addressRegion":"Eleuthera","addressCountry":"BS"},"areaServed":["Eleuthera","Governors Harbour","Palmetto Point","Windermere Island","Rock Sound","Tarpum Bay","Hatchet Bay","Gregory Town","Harbour Island"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom home construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Renovations and remodels"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Additions and extensions"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Swimming pool construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Roof replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Docks and waterfront structures"}}]}}</script>
