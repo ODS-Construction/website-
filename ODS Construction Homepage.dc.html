@@ -42,14 +42,6 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 .hero-copy { position: relative; z-index: 2; padding: 96px clamp(24px, calc((100vw - 1280px) * 1000), 180px) 64px 24px; animation: heroRise 900ms 250ms cubic-bezier(.2,.7,.2,1) both; }
 .hero-tag { position: absolute; z-index: 2; left: max(24px, calc(50% - 596px)); bottom: 28px; font: 500 12px/1.4 Inter, system-ui, sans-serif; color: rgba(255,255,255,0.76); }
 @media (max-width: 1199px) { .hero-copy h1 { max-width: 9em; } }
-.half { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
-.half-text { box-sizing: border-box; background: #10264A; color: #FFFFFF; padding: 120px 28px 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
-.half-text h2 { margin: auto 0; align-self: center; max-width: 11em; text-align: center; font: 700 clamp(30px, 3.2vw, 50px)/1.08 Manrope, Archivo, system-ui, sans-serif; letter-spacing: -0.03em; text-wrap: balance; }
-.half-text p { margin: 0; max-width: 34em; font: 500 16px/1.5 Inter, system-ui, sans-serif; color: #C3CDD9; }
-.half-text a { color: #FFFFFF; font-weight: 600; text-underline-offset: 4px; }
-.half-photo { position: relative; min-height: 60vh; overflow: hidden; }
-.half-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 50%; }
-.half-photo span { position: absolute; left: 16px; bottom: 16px; font: 500 12px/1.4 Inter, system-ui, sans-serif; color: #FFFFFF; text-shadow: 0 1px 6px rgba(0,0,0,0.7); }
 @keyframes heroSettle { from { transform: scale(1.06); } to { transform: none; } }
 @keyframes heroRise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
 @media (max-width: 899px) {
@@ -60,9 +52,6 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
   .hero-photo::after { background: linear-gradient(180deg, rgba(9,22,46,0.4) 0%, rgba(9,22,46,0) 24%, rgba(16,38,74,0) 62%, #10264A 100%); }
   .hero-copy { margin-top: -28px !important; padding: 0 24px 68px; }
   .hero-copy > div { gap: 20px !important; }
-  .half { grid-template-columns: 1fr; min-height: 0; }
-  .half-text { padding: 88px 20px 40px; min-height: 70vh; }
-  .half-text h2 { text-align: left; align-self: flex-start; }
 }
 @media (max-width: 899px) and (max-height: 779px) { .hero { position: relative; } }
 @media (prefers-reduced-motion: reduce) { .hero-photo img, .hero-copy { animation: none; } }
@@ -146,14 +135,15 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 </section>
 
 <!-- 2 ABOUT -->
-<section id="about" class="half" data-screen-label="About">
-  <div class="half-text">
-    <h2>Built on this island for 26 years.</h2>
-    <p>A family-run builder in Palmetto Point. Custom homes, renovations and pools, the length of Eleuthera. <a href="/about">More about us</a></p>
-  </div>
-  <div class="half-photo">
-    <img src="/images/site-view.webp" width="1260" height="1200" loading="lazy" alt="Block walls going up inside an ODS build, with green hills and the sea through the windows">
-    <span>Same house, on site</span>
+<section id="about" data-screen-label="About" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 480px), 1fr)); background:#FFFFFF">
+  <div data-reveal="1" style="position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:center; padding:clamp(72px, 8vw, 120px) max(clamp(24px, 7vw, 120px), clamp(24px, calc((100vw - 1280px) * 1000), 180px)) clamp(72px, 8vw, 120px) clamp(24px, 7vw, 120px); box-sizing:border-box">
+    <div aria-hidden="true" style="position:absolute; right:-40px; top:50%; transform:translateY(-50%); font:800 clamp(280px, 30vw, 460px)/1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.05em; color:transparent; -webkit-text-stroke:2px rgba(16,38,74,0.14); opacity:0.3; pointer-events:none; user-select:none">ODS</div>
+    <div style="position:relative; max-width:620px; display:flex; flex-direction:column; gap:28px">
+      <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Built on this island for 26 years.</h2>
+      <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">A family-run builder in Palmetto Point. Custom homes, renovations and pools, the length of Eleuthera.</p>
+      <a href="/about" style="align-self:flex-start; font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.12em; text-transform:uppercase; color:#10264A; text-decoration:none; padding-bottom:8px; border-bottom:1px solid #10264A">More about us</a>
+      <a href="/about" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#10264A; color:#FFFFFF">About ODS Construction <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+    </div>
   </div>
 </section>
 
