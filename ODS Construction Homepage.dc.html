@@ -38,27 +38,33 @@ a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
 input::placeholder, textarea::placeholder { color: #7A828C; }
 .site-header { position: fixed; inset: 0 0 auto 0; z-index: 40; transition: background 300ms ease, color 300ms ease, box-shadow 300ms ease; }
-.hero { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 640px; display: flex; align-items: center; background: #10264A; overflow: hidden; }
+.hero { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 640px; background: #94B0D9; overflow: hidden; }
 main > section:not(.hero) { position: relative; z-index: 1; background-color: #FFFFFF; }
-.hero-photo { position: absolute; inset: 0; }
-.hero-photo img { display: block; width: 124%; max-width: none; height: 100%; object-fit: cover; object-position: 30% 60%; animation: heroSettle 1600ms cubic-bezier(.2,.7,.2,1) both; }
-.hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #4D5D7A 0%, #5F6E88 40%, #A6AFBF 57%, #FFFFFF 78%); mix-blend-mode: multiply; }
-.hero-photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(9,22,46,0.4) 0%, rgba(9,22,46,0) 22%, rgba(9,22,46,0) 52%, rgba(9,22,46,0.66) 100%), linear-gradient(90deg, rgba(9,22,46,0.5) 0%, rgba(9,22,46,0.38) 42%, rgba(9,22,46,0) 70%); }
-.hero-copy { position: relative; z-index: 2; padding: 96px clamp(24px, calc((100vw - 1280px) * 1000), 180px) 64px 24px; animation: heroRise 900ms 250ms cubic-bezier(.2,.7,.2,1) both; }
-.hero-tag { position: absolute; z-index: 2; left: max(24px, calc(50% - 596px)); bottom: 28px; font: 500 12px/1.4 Inter, system-ui, sans-serif; color: rgba(255,255,255,0.76); }
-@media (max-width: 1199px) { .hero-copy h1 { max-width: 9em; } }
-@keyframes heroSettle { from { transform: scale(1.06); } to { transform: none; } }
-@keyframes heroRise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+/* The stage keeps the photo's shape, so the lettering meets the roof at the same point on every screen. */
+.hero-stage { position: absolute; top: 14vh; top: 14svh; top: clamp(2svh, calc(14svh - (100vw - 178svh) * 0.25), 14svh); left: 50%; width: max(100%, 178vh); width: max(100%, 178svh); aspect-ratio: 2400 / 1352; transform: translateX(-50%); container-type: inline-size; }
+.hero-stage img { position: absolute; top: 0; left: 0; display: block; width: 100%; height: auto; }
+.hero-stage::after { content: ""; position: absolute; top: -2px; left: 0; right: 0; height: 18%; z-index: 1; background: linear-gradient(#94B0D9, rgba(148,176,217,0)); }
+.hero-title { position: absolute; z-index: 2; left: 50%; bottom: calc(100% - 18.3cqw); transform: translateX(-50%); margin: 0; color: #FFFFFF; font-family: Manrope, Archivo, system-ui, sans-serif; font-weight: 800; white-space: nowrap; animation: heroRise 1100ms 150ms cubic-bezier(.2,.7,.2,1) both; }
+.hero-title small { display: block; padding-left: 0.3em; margin-bottom: -0.2em; font-size: clamp(18px, 1.8vw, 30px); letter-spacing: -0.01em; }
+.hero-title span { display: block; font-size: min(14cqw, 15.6vw); line-height: 1; letter-spacing: -0.055em; padding-right: 0.055em; text-transform: uppercase; }
+.hero-front { z-index: 3; }
+.hero-bar { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding: 160px clamp(20px, 2vw, 28px) 28px; background: linear-gradient(rgba(9,22,46,0), rgba(9,22,46,0.62) 55%, rgba(9,22,46,0.88)); color: #FFFFFF; }
+.hero-bar p { margin: 0; font: 700 clamp(17px, 1.6vw, 24px)/1.4 Manrope, Archivo, system-ui, sans-serif; }
+.hero-bar .hero-tag { display: block; margin-top: 10px; font: 500 12px/1.4 Inter, system-ui, sans-serif; color: rgba(255,255,255,0.76); }
+.hero-cta { flex: none; display: inline-flex; align-items: center; gap: 12px; background: #FFFFFF; color: #10264A; padding: 19px 34px; border-radius: 2px; font: 600 16px Inter, system-ui, sans-serif; text-decoration: none; }
+.hero-cta:hover { background: #DDE1E5; color: #10264A; }
+@keyframes heroRise { from { opacity: 0; translate: 0 56px; } to { opacity: 1; translate: 0 0; } }
 @media (max-width: 899px) {
-  .hero { position: relative; height: auto; min-height: 100vh; min-height: 100svh; flex-direction: column; align-items: stretch; }
-  .hero-photo { position: relative; inset: auto; flex: 1 0 auto; height: 54vh; height: 54svh; min-height: 330px; }
-  .hero-photo img { position: absolute; inset: 0; width: 100%; object-position: 50% 30%; }
-  .hero-photo::before { display: none; }
-  .hero-photo::after { background: linear-gradient(180deg, rgba(9,22,46,0.4) 0%, rgba(9,22,46,0) 24%, rgba(16,38,74,0) 62%, #10264A 100%); }
-  .hero-copy { margin-top: -28px !important; padding: 0 24px 68px; }
-  .hero-copy > div { gap: 20px !important; }
+  .hero { position: relative; height: auto; min-height: 0; background: #10264A; }
+  .hero-stage { position: relative; top: auto; left: auto; transform: none; width: 100%; aspect-ratio: 1080 / 1351; margin-top: 112px; }
+  .hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 113px; background: #88A8D6; }
+  .hero-stage::after { background: linear-gradient(#88A8D6, rgba(136,168,214,0)); }
+  .hero-title { bottom: calc(100% - 33.4cqw); }
+  .hero-title span { font-size: 16.4cqw; }
+  .hero-bar { position: relative; flex-direction: column; align-items: stretch; gap: 22px; margin-top: -130px; padding: 90px 24px 40px; background: linear-gradient(rgba(16,38,74,0), #10264A 90px); }
+  .hero-cta { justify-content: center; }
 }
-@media (prefers-reduced-motion: reduce) { .hero-photo img, .hero-copy { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-title { animation: none; } }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","@id":"https://www.odsconstruction.com/#organization","url":"https://www.odsconstruction.com","email":"info@odsconstruction.com","name":"ODS Construction","slogan":"Your Vision, Built Right.","telephone":"+1-242-470-8131","foundingDate":"2000","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"17:00"},"address":{"@type":"PostalAddress","streetAddress":"Dry Hill Rd","addressLocality":"Palmetto Point","addressRegion":"Eleuthera","addressCountry":"BS"},"areaServed":["Eleuthera","Governors Harbour","Palmetto Point","Windermere Island","Rock Sound","Tarpum Bay","Hatchet Bay","Gregory Town","Harbour Island"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom home construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Renovations and remodels"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Additions and extensions"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Swimming pool construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Roof replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Docks and waterfront structures"}}]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.odsconstruction.com/#website","url":"https://www.odsconstruction.com/","name":"ODS Construction","inLanguage":"en","publisher":{"@id":"https://www.odsconstruction.com/#organization"}}</script>
@@ -115,24 +121,21 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 
 <!-- 1 HERO -->
 <section id="top" class="hero" data-screen-label="Hero">
-  <div class="hero-photo">
+  <div class="hero-stage">
     <picture>
       <source media="(max-width: 899px)" srcset="/images/hero-phone.webp" type="image/webp">
-      <img src="/images/hero-desktop.webp" width="2400" height="1351" alt="Rendering of an ODS hillside home in Eleuthera, with white stucco walls and wood soffits" fetchpriority="high">
+      <img src="/images/hero-desktop.webp" width="2400" height="1352" alt="Rendering of an ODS hillside home in Eleuthera, with white stucco walls and wood soffits" fetchpriority="high">
+    </picture>
+    <h1 class="hero-title"><small>We build</small> <span>Eleuthera</span></h1>
+    <picture>
+      <source media="(max-width: 899px)" srcset="/images/hero-phone-front.webp" type="image/webp">
+      <img class="hero-front" src="/images/hero-desktop-front.webp" width="2400" height="676" alt="">
     </picture>
   </div>
-  <div class="hero-copy" style="position:relative; z-index:1; max-width:1240px; width:100%; margin:0 auto; box-sizing:border-box; pointer-events:none">
-    <div style="max-width:760px; display:flex; flex-direction:column; align-items:flex-start; gap:32px; pointer-events:auto">
-      <h1 style="margin:0; font:800 clamp(40px, 6vw, 84px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Your island. Your vision. Built right.</h1>
-      <p style="margin:0; padding-left:14px; border-left:1px solid rgba(255,255,255,0.6); font:500 clamp(15px, 1.2vw, 18px)/1.4 Inter, system-ui, sans-serif; color:rgba(255,255,255,0.92)">Custom homes, renovations and pools in Eleuthera.</p>
-      <a href="#process" style="display:inline-flex; align-items:center; gap:10px; font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.12em; text-transform:uppercase; color:#FFFFFF; text-decoration:none; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.7)">See how we build <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 5l4 4 4-4"></path></svg></a>
-      <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:8px">
-        <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:#FFFFFF; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#DDE1E5; border-color:#DDE1E5">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
-        <a href="/services" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid rgba(255,255,255,0.85)" style-hover="background:rgba(255,255,255,0.1)">What we build <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
-      </div>
-    </div>
+  <div class="hero-bar">
+    <p>Homes, renovations and pools.<br>Family-run since 2000.<span class="hero-tag">Rendering of an ODS build in progress, Eleuthera</span></p>
+    <a href="#contact" class="hero-cta">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
   </div>
-  <span class="hero-tag">Rendering of an ODS build in progress, Eleuthera</span>
 </section>
 
 <!-- 2 ABOUT -->
