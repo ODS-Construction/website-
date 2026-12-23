@@ -17,7 +17,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ODS Construction">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.odsconstruction.com/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rendering of an ODS hillside home in Eleuthera">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.odsconstruction.com/images/og-share.jpg">
 <meta name="twitter:description" content="Thanks for reaching out to ODS Construction. We've received your request and will be in touch shortly. Your Vision, Built Right.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/site.webmanifest">
@@ -31,8 +36,6 @@ body { margin: 0; background: #FFFFFF; color: #3A3F47; font-family: Inter, syste
 a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
-/* The roof drawing is wider than its section: clip it so it can never add scroll. */
-@supports (overflow: clip) { section[data-screen-label="Final CTA"], section[data-screen-label="Thank you"] { overflow: clip !important; } }
 </style>
 <noscript><style>sc-if:not([value="{{ isDesktopNav }}"]):not([value="{{ showBackstory }}"]),sc-for{display:none!important}header>div{height:auto!important;min-height:88px;flex-wrap:wrap;row-gap:8px}header nav{flex-wrap:wrap;gap:8px 24px!important}header nav button{display:none!important}</style></noscript>
 <script src="./support.js"></script>
@@ -87,8 +90,8 @@ a:hover { color: #0B4A8F; }
 
 <!-- CONFIRMATION -->
 <section ref="{{ bandRef }}" data-screen-label="Thank you" style="margin-top:-88px; padding-top:88px; position:relative; isolation:isolate; background:#10264A; overflow:hidden; min-height:min(640px, 78vh); display:flex; align-items:center">
-  <!-- The ODS logo roof at full scale, centred over the message. -->
-  <svg aria-hidden="true" viewBox="0 0 3600 1600" width="3600" height="1600" style="position:absolute; z-index:-1; left:50%; top:0; margin:-590px 0 0 -1800px; max-width:none; pointer-events:none"><path d="M1767,716L-245,-592L-290,-543L1747,727ZM1685,758L-381,-464L-425,-414L1664,768ZM1603,799L-513,-334L-556,-283L1581,809ZM1521,840L-641,-203L-683,-150L1498,851ZM1439,881L-765,-69L-806,-15L1415,892ZM1356,922L-886,66L-926,121L1333,934ZM1274,963L-1002,203L-1041,259L1250,975ZM1192,1004L-1115,341L-1152,398L1167,1017ZM1110,1045L-1223,481L-1259,539L1084,1058ZM1028,1086L-1327,621L-1362,680L1001,1099ZM946,1127L-1426,762L-1460,822L918,1141ZM864,1168L-1522,904L-1555,964L835,1182ZM781,1209L-1613,1047L-1645,1107L753,1224ZM699,1250L-1700,1189L-1730,1250L670,1265ZM1833,716L3845,-592L3890,-543L1853,727ZM1915,758L3981,-464L4025,-414L1936,768ZM1997,799L4113,-334L4156,-283L2019,809ZM2079,840L4241,-203L4283,-150L2102,851ZM2161,881L4365,-69L4406,-15L2185,892ZM2244,922L4486,66L4526,121L2267,934ZM2326,963L4602,203L4641,259L2350,975ZM2408,1004L4715,341L4752,398L2433,1017ZM2490,1045L4823,481L4859,539L2516,1058ZM2572,1086L4927,621L4962,680L2599,1099ZM2654,1127L5026,762L5060,822L2682,1141ZM2736,1168L5122,904L5155,964L2765,1182ZM2819,1209L5213,1047L5245,1107L2847,1224ZM2901,1250L5300,1189L5330,1250L2930,1265ZM1688,602L1800,676L1912,602L1938,616L1800,701L1662,616ZM1720,571L1800,624L1880,571L1906,585L1800,649L1694,585Z" fill="#1B3A6B" fill-opacity="0.62"></path></svg>
+  <!-- Two roof lines at the logo's 1:2 pitch. -->
+  <svg aria-hidden="true" data-roof-lines viewBox="0 0 1440 500" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#FFFFFF" style="position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; stroke-opacity:0.14; stroke-width:2px"><path d="M-40 460L720 80L1480 460M-40 500L720 120L1480 500"></path></svg>
   <div style="position:relative; max-width:700px; margin:0 auto; box-sizing:border-box; padding:64px 24px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:28px">
     <div aria-hidden="true" style="width:76px; height:76px; border-radius:50%; border:1.5px solid rgba(255,255,255,0.4); display:grid; place-items:center">
       <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" style="stroke-width:2px; stroke-linecap:round; stroke-linejoin:round"><path d="M4 12l5 5L20 6"></path></svg>
