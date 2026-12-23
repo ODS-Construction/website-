@@ -275,7 +275,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
 </section>
 
 <!-- 3 WHAT HAPPENS NEXT -->
-<section id="next" data-screen-label="What happens next" style="background:#EFF2F4; padding:clamp(72px, 9vw, 140px) 24px">
+<section id="next" data-screen-label="What happens next" style="background:#E7E2DA; padding:clamp(72px, 9vw, 140px) 24px">
   <div data-reveal="1" style="max-width:900px; margin:0 auto; display:flex; flex-direction:column; gap:48px">
     <div style="display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center">
       <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#626B7C">After you send it</span>
@@ -530,7 +530,7 @@ class Component extends DCLogic {
       files,
       hasFiles: files.length > 0,
       dropBorder: dragOver ? '#10264A' : '#D9D4CC',
-      dropBg: dragOver ? 'rgba(16,38,74,0.06)' : '#EFF2F4',
+      dropBg: dragOver ? 'rgba(16,38,74,0.06)' : '#E7E2DA',
       dragOver: (e) => { e.preventDefault(); if (!dragOver) this.setState({ dragOver: true }); },
       dragLeave: () => this.setState({ dragOver: false }),
       dropFiles: (e) => { e.preventDefault(); this._addFiles(e.dataTransfer && e.dataTransfer.files); },
