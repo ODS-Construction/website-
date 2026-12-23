@@ -32,12 +32,12 @@ a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
 input::placeholder, textarea::placeholder { color: #7A828C; }
-.hero { position: relative; min-height: max(700px, calc(100vh - 88px)); display: flex; align-items: center; background: #F8F2E9; overflow: hidden; }
+.hero { position: relative; min-height: max(700px, calc(100vh - 88px)); display: flex; align-items: center; background: #EDF0F3; overflow: hidden; }
 .hero-copy { padding: 88px clamp(24px, calc((100vw - 1280px) * 1000), 180px) 104px 24px; }
-.hero-eye { font: 600 13px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: #B5432C; }
-.hero-title { margin: 0; font: 800 clamp(46px, 7vw, 104px)/1.06 Manrope, Archivo, system-ui, sans-serif; letter-spacing: -0.035em; color: #10264A; }
+.hero-eye { font: 600 13px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: #0B4A8F; }
+.hero-title { margin: 0; font: 800 clamp(46px, 7vw, 104px)/1.06 Manrope, Archivo, system-ui, sans-serif; letter-spacing: -0.035em; color: #758191; }
 .hero-title span { display: block; }
-.hero-title .accent { color: #DD5F45; }
+.hero-title .accent { color: #10264A; }
 /* Photo keeps its own color; the slanted edge echoes the shed roofs ODS builds. */
 .hero-photo { position: absolute; top: 0; right: 0; bottom: 0; left: 51%; overflow: hidden; clip-path: polygon(13% 0, 100% 0, 100% 100%, 0 100%); }
 .hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%; }
@@ -72,7 +72,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
         <a href="/services" style="font:600 15px Inter, system-ui, sans-serif; color:#101820; text-decoration:none" style-hover="color:#0B4A8F">Services</a>
         <a href="/process" style="font:600 15px Inter, system-ui, sans-serif; color:#101820; text-decoration:none" style-hover="color:#0B4A8F">Process</a>
         <a href="/about" style="font:600 15px Inter, system-ui, sans-serif; color:#101820; text-decoration:none" style-hover="color:#0B4A8F">About</a>
-        <a href="/contact" style="font:600 15px Inter, system-ui, sans-serif; color:#10264A; background:#F08A73; padding:14px 22px; border-radius:2px; text-decoration:none" style-hover="background:#F5A492">Start your build</a>
+        <a href="/contact" style="font:600 15px Inter, system-ui, sans-serif; color:#FFFFFF; background:#10264A; padding:14px 22px; border-radius:2px; text-decoration:none" style-hover="background:#0B4A8F">Start your build</a>
       </nav>
     </sc-if>
     <sc-if value="{{ isMobileNav }}" hint-placeholder-val="{{ false }}">
@@ -118,7 +118,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
       <h1 class="hero-title"><span>Family run.</span> <span>Island made.</span> <span class="accent">Built right.</span></h1>
       <p style="margin:0; max-width:26em; font:500 clamp(16px, 1.3vw, 19px)/1.5 Inter, system-ui, sans-serif; color:#3A3F47; text-wrap:pretty">Custom homes, renovations and pools, built by one family for 26 years.</p>
       <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:8px">
-        <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:#F08A73; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #F08A73" style-hover="background:#F5A492; border-color:#F5A492">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+        <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:#10264A; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#0B4A8F; border-color:#0B4A8F">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
         <a href="/services" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:rgba(16,38,74,0.06)">What we build <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </div>
