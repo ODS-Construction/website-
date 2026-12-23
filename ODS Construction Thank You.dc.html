@@ -31,6 +31,8 @@ body { margin: 0; background: #FFFFFF; color: #3A3F47; font-family: Inter, syste
 a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
+/* The roof drawing is wider than its section: clip it so it can never add scroll. */
+@supports (overflow: clip) { section[data-screen-label="Final CTA"], section[data-screen-label="Thank you"] { overflow: clip !important; } }
 </style>
 <noscript><style>sc-if:not([value="{{ isDesktopNav }}"]):not([value="{{ showBackstory }}"]),sc-for{display:none!important}header>div{height:auto!important;min-height:88px;flex-wrap:wrap;row-gap:8px}header nav{flex-wrap:wrap;gap:8px 24px!important}header nav button{display:none!important}</style></noscript>
 <script src="./support.js"></script>
