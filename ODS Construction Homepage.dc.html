@@ -358,13 +358,13 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
             <input type="hidden" name="from_name" value="ODS Construction Website">
             <input type="hidden" name="redirect" value="https://www.odsconstruction.com/thank-you">
             <label for="f-name" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Name</label>
-            <input id="f-name" name="name" type="text" required placeholder="Name" autocomplete="name" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-name" name="name" type="text" required="required" placeholder="Name" autocomplete="name" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
             <label for="f-email" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Email</label>
-            <input id="f-email" name="email" type="email" required placeholder="Email" autocomplete="email" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-email" name="email" type="email" required="required" placeholder="Email" autocomplete="email" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
             <label for="f-phone" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Phone</label>
             <input id="f-phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
             <label for="f-type" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Project type</label>
-            <select id="f-type" name="projectType" required defaultValue="" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF; appearance:auto">
+            <select id="f-type" name="projectType" required="required" defaultValue="" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF; appearance:auto">
               <option value="" disabled>Project type</option>
               <option value="New Construction">New Construction</option>
               <option value="Renovation">Renovation</option>
@@ -510,5 +510,6 @@ class Component extends DCLogic {
   }
 }
 </script>
+<script src="./contact-bar.js" defer></script>
 </body>
 </html>
