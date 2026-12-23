@@ -27,14 +27,14 @@
 <style>
 html { scroll-behavior: smooth; }
 html, body, #dc-root, .sc-host { height: auto; min-height: 100%; }
-body { margin: 0; background: #FFFFFF; color: #3A3F47; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: #F1EEE9; color: #10264A; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
 input::placeholder, textarea::placeholder { color: #7A828C; }
 .site-header { position: fixed; inset: 0 0 auto 0; z-index: 40; transition: background 300ms ease, color 300ms ease, box-shadow 300ms ease; }
 .hero { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 640px; display: flex; align-items: center; background: #10264A; overflow: hidden; }
-main > section:not(.hero) { position: relative; z-index: 1; background-color: #FFFFFF; }
+main > section:not(.hero) { position: relative; z-index: 1; background-color: #F1EEE9; }
 .hero-photo { position: absolute; inset: 0; }
 .hero-photo img { display: block; width: 124%; max-width: none; height: 100%; object-fit: cover; object-position: 30% 60%; animation: heroSettle 1600ms cubic-bezier(.2,.7,.2,1) both; }
 .hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #4D5D7A 0%, #5F6E88 40%, #A6AFBF 57%, #FFFFFF 78%); mix-blend-mode: multiply; }
@@ -96,16 +96,16 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 </header>
 
 <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
-  <div role="dialog" aria-label="Menu" style="position:fixed; inset:0; z-index:60; background:#FFFFFF; display:flex; flex-direction:column; padding:24px">
+  <div role="dialog" aria-label="Menu" style="position:fixed; inset:0; z-index:60; background:#F1EEE9; display:flex; flex-direction:column; padding:24px">
     <div style="display:flex; justify-content:space-between; align-items:center; height:40px">
       <span style="display:flex; align-items:center; gap:10px; color:#10264A"><img src="/brand/ods-icon-navy.svg" alt="" width="53" height="28" style="display:block; width:53px; height:28px"><span style="font: 800 30px/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em">ODS</span></span>
-      <button type="button" aria-label="Close menu" onClick="{{ toggleMenu }}" style="background:none; border:none; cursor:pointer; color:#101820; font:600 15px Inter, system-ui, sans-serif; min-width:44px; min-height:44px">Close</button>
+      <button type="button" aria-label="Close menu" onClick="{{ toggleMenu }}" style="background:none; border:none; cursor:pointer; color:#10264A; font:600 15px Inter, system-ui, sans-serif; min-width:44px; min-height:44px">Close</button>
     </div>
     <nav aria-label="Primary" style="display:flex; flex-direction:column; gap:8px; margin-top:48px">
-      <a href="/services" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Services</a>
-      <a href="/process" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Process</a>
-      <a href="/about" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">About</a>
-      <a href="/contact" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Contact</a>
+      <a href="/services" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Services</a>
+      <a href="/process" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Process</a>
+      <a href="/about" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">About</a>
+      <a href="/contact" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Contact</a>
     </nav>
     <a href="#contact" onClick="{{ toggleMenu }}" style="margin-top:auto; display:inline-flex; align-items:center; justify-content:center; gap:12px; background:#10264A; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none">Request an estimate</a>
   </div>
@@ -127,7 +127,7 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
       <p style="margin:0; padding-left:14px; border-left:1px solid rgba(255,255,255,0.6); font:500 clamp(15px, 1.2vw, 18px)/1.4 Inter, system-ui, sans-serif; color:rgba(255,255,255,0.92)">Custom homes, renovations and pools in Eleuthera.</p>
       <a href="#process" style="display:inline-flex; align-items:center; gap:10px; font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.12em; text-transform:uppercase; color:#FFFFFF; text-decoration:none; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.7)">See how we build <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 5l4 4 4-4"></path></svg></a>
       <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:8px">
-        <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:#FFFFFF; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#DDE1E5; border-color:#DDE1E5">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+        <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:#F1EEE9; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#D9D4CC; border-color:#D9D4CC">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
         <a href="/services" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid rgba(255,255,255,0.85)" style-hover="background:rgba(255,255,255,0.1)">What we build <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </div>
@@ -136,12 +136,12 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 </section>
 
 <!-- 2 ABOUT -->
-<section id="about" data-screen-label="About" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 480px), 1fr)); background:#FFFFFF">
+<section id="about" data-screen-label="About" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 480px), 1fr)); background:#F1EEE9">
   <div data-reveal="1" style="position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:center; padding:clamp(72px, 8vw, 120px) max(clamp(24px, 7vw, 120px), clamp(24px, calc((100vw - 1280px) * 1000), 180px)) clamp(72px, 8vw, 120px) max(24px, calc(50% - 596px)); box-sizing:border-box">
-    <div aria-hidden="true" style="position:absolute; right:-40px; top:50%; transform:translateY(-50%); font:800 clamp(280px, 30vw, 460px)/1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.05em; color:transparent; -webkit-text-stroke:2px rgba(16,38,74,0.14); opacity:0.3; pointer-events:none; user-select:none">ODS</div>
+    <div aria-hidden="true" style="position:absolute; right:-40px; top:50%; transform:translateY(-50%); font:600 clamp(280px, 30vw, 460px)/1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.05em; color:transparent; -webkit-text-stroke:2px rgba(16,38,74,0.14); opacity:0.3; pointer-events:none; user-select:none">ODS</div>
     <div style="position:relative; max-width:620px; display:flex; flex-direction:column; gap:28px">
-      <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Built on this island for 26 years.</h2>
-      <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">A family-run builder in Palmetto Point. Custom homes, renovations and pools, the length of Eleuthera.</p>
+      <h2 style="margin:0; font:600 clamp(30px, 3.1vw, 46px)/1.08 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Built on this island for 26 years.</h2>
+      <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">A family-run builder in Palmetto Point. Custom homes, renovations and pools, the length of Eleuthera.</p>
       <a href="/about" style="align-self:flex-start; font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.12em; text-transform:uppercase; color:#10264A; text-decoration:none; padding-bottom:8px; border-bottom:1px solid #10264A">More about us</a>
       <a href="/about" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#10264A; color:#FFFFFF">About ODS Construction <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
     </div>
@@ -154,11 +154,11 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
     <div data-reveal="1" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap:clamp(40px, 5vw, 80px)">
       <div style="display:flex; flex-direction:column; gap:28px">
         <div style="display:inline-flex; flex-direction:column; gap:12px; align-self:flex-start">
-          <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#7A828C">What we build</span>
-          <span style="display:block; height:1px; width:100%; min-width:88px; background:#DDE1E5"></span>
+          <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#626B7C">What we build</span>
+          <span style="display:block; height:1px; width:100%; min-width:88px; background:#D9D4CC"></span>
         </div>
-        <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">What we build.</h2>
-        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">One contractor. One written scope.</p>
+        <h2 style="margin:0; font:600 clamp(30px, 3.1vw, 46px)/1.08 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">What we build.</h2>
+        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">One contractor. One written scope.</p>
       </div>
       
     </div>
@@ -171,36 +171,36 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 
     <article data-reveal="1" style="display:flex; flex-wrap:wrap; gap:clamp(40px, 5vw, 80px); align-items:center">
       <div style="flex:1 1 400px; min-width:0; order:2; display:flex; flex-direction:column; gap:24px">
-        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#7A828C"><span style="color:#101820">01</span> / 04</span>
-        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #DDE1E5; font:800 clamp(28px, 3vw, 42px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Custom Home Construction</h3>
-        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">Foundation to handover, built for hurricanes and salt.</p>
+        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#626B7C"><span style="color:#10264A">01</span> / 04</span>
+        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #D9D4CC; font:600 clamp(24px, 2.1vw, 30px)/1.15 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Custom Home Construction</h3>
+        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Foundation to handover, built for hurricanes and salt.</p>
         <a href="/services#new-home-construction" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#10264A; color:#FFFFFF">Explore new construction <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </article>
 
     <article data-reveal="1" style="display:flex; flex-wrap:wrap; gap:clamp(40px, 5vw, 80px); align-items:center">
       <div style="flex:1 1 400px; min-width:0; order:1; display:flex; flex-direction:column; gap:24px">
-        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#7A828C"><span style="color:#101820">02</span> / 04</span>
-        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #DDE1E5; font:800 clamp(28px, 3vw, 42px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Renovations &amp; Remodels</h3>
-        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">Kitchens, bathrooms and full refits, done right.</p>
+        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#626B7C"><span style="color:#10264A">02</span> / 04</span>
+        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #D9D4CC; font:600 clamp(24px, 2.1vw, 30px)/1.15 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Renovations &amp; Remodels</h3>
+        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Kitchens, bathrooms and full refits, done right.</p>
         <a href="/services#renovations" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#10264A; color:#FFFFFF">Explore renovations <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </article>
 
     <article data-reveal="1" style="display:flex; flex-wrap:wrap; gap:clamp(40px, 5vw, 80px); align-items:center">
       <div style="flex:1 1 400px; min-width:0; order:2; display:flex; flex-direction:column; gap:24px">
-        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#7A828C"><span style="color:#101820">03</span> / 04</span>
-        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #DDE1E5; font:800 clamp(28px, 3vw, 42px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Additions &amp; Extensions</h3>
-        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">A wing, a second storey or a guest cottage.</p>
+        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#626B7C"><span style="color:#10264A">03</span> / 04</span>
+        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #D9D4CC; font:600 clamp(24px, 2.1vw, 30px)/1.15 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Additions &amp; Extensions</h3>
+        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">A wing, a second storey or a guest cottage.</p>
         <a href="/services#additions" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#10264A; color:#FFFFFF">Explore additions <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </article>
 
     <article data-reveal="1" style="display:flex; flex-wrap:wrap; gap:clamp(40px, 5vw, 80px); align-items:center">
       <div style="flex:1 1 400px; min-width:0; order:1; display:flex; flex-direction:column; gap:24px">
-        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#7A828C"><span style="color:#101820">04</span> / 04</span>
-        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #DDE1E5; font:800 clamp(28px, 3vw, 42px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Swimming Pool Construction</h3>
-        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">Concrete pools, built for island ground.</p>
+        <span style="font:600 13px Inter, system-ui, sans-serif; letter-spacing:0.1em; color:#626B7C"><span style="color:#10264A">04</span> / 04</span>
+        <h3 style="margin:0; padding-bottom:24px; border-bottom:1px solid #D9D4CC; font:600 clamp(24px, 2.1vw, 30px)/1.15 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Swimming Pool Construction</h3>
+        <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Concrete pools, built for island ground.</p>
         <a href="/services#pools" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#10264A; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #10264A" style-hover="background:#10264A; color:#FFFFFF">Explore pool construction <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       </div>
     </article>
@@ -208,8 +208,8 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 
     <!-- 5 NAVY CTA BAND -->
     <div data-reveal="1" style="background:#10264A; padding:clamp(40px, 5vw, 72px) clamp(28px, 5vw, 64px); display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap">
-      <h2 style="margin:0; font:800 clamp(30px, 3.8vw, 56px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF">See everything we build</h2>
-      <a href="/services" aria-label="See everything we build" style="width:72px; height:72px; display:grid; place-items:center; border:1.5px solid #FFFFFF; color:#FFFFFF; border-radius:2px; text-decoration:none; flex:none" style-hover="background:#FFFFFF; color:#10264A"><svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+      <h2 style="margin:0; font:600 clamp(30px, 3.8vw, 56px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#FFFFFF">See everything we build</h2>
+      <a href="/services" aria-label="See everything we build" style="width:72px; height:72px; display:grid; place-items:center; border:1.5px solid #FFFFFF; color:#FFFFFF; border-radius:2px; text-decoration:none; flex:none" style-hover="background:#F1EEE9; color:#10264A"><svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
     </div>
   </div>
 </section>
@@ -220,55 +220,55 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
     <div data-reveal="1" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap:clamp(32px, 5vw, 80px); align-items:start">
       <div style="display:flex; flex-direction:column; gap:28px">
         <div style="display:inline-flex; flex-direction:column; gap:12px; align-self:flex-start">
-          <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#7A828C">Our process</span>
-          <span style="display:block; height:1px; width:100%; min-width:88px; background:#DDE1E5"></span>
+          <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#626B7C">Our process</span>
+          <span style="display:block; height:1px; width:100%; min-width:88px; background:#D9D4CC"></span>
         </div>
-        <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">How We Work</h2>
+        <h2 style="margin:0; font:600 clamp(30px, 3.1vw, 46px)/1.08 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">How We Work</h2>
       </div>
-      <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">Five steps. You always know what's next.</p>
+      <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Five steps. You always know what's next.</p>
     </div>
 
     <ol data-reveal="1" style="list-style:none; margin:0; padding:0; position:relative">
-      <div aria-hidden="true" style="position:absolute; left:28px; top:48px; bottom:48px; width:1px; background:#DDE1E5"></div>
-      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:0 0 48px; border-bottom:1px solid #DDE1E5">
-        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#FFFFFF; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">01</span>
+      <div aria-hidden="true" style="position:absolute; left:28px; top:48px; bottom:48px; width:1px; background:#D9D4CC"></div>
+      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:0 0 48px; border-bottom:1px solid #D9D4CC">
+        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#F1EEE9; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">01</span>
         <div style="display:flex; flex-direction:column; gap:12px; padding-top:14px">
-          <h3 style="margin:0; font:800 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Site Visit &amp; Scope</h3>
-          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">We walk your site. Free.</p>
+          <h3 style="margin:0; font:600 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">Site Visit &amp; Scope</h3>
+          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">We walk your site. Free.</p>
         </div>
       </li>
-      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0; border-bottom:1px solid #DDE1E5">
-        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#FFFFFF; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">02</span>
+      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0; border-bottom:1px solid #D9D4CC">
+        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#F1EEE9; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">02</span>
         <div style="display:flex; flex-direction:column; gap:12px; padding-top:14px">
-          <h3 style="margin:0; font:800 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">The Written Estimate</h3>
-          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">A written estimate, delivered costs included.</p>
+          <h3 style="margin:0; font:600 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">The Written Estimate</h3>
+          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">A written estimate, delivered costs included.</p>
         </div>
       </li>
-      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0; border-bottom:1px solid #DDE1E5">
-        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#FFFFFF; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">03</span>
+      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0; border-bottom:1px solid #D9D4CC">
+        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#F1EEE9; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">03</span>
         <div style="display:flex; flex-direction:column; gap:12px; padding-top:14px">
-          <h3 style="margin:0; font:800 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Procurement &amp; Scheduling</h3>
-          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">Long-lead items ordered first.</p>
+          <h3 style="margin:0; font:600 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">Procurement &amp; Scheduling</h3>
+          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Long-lead items ordered first.</p>
         </div>
       </li>
-      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0; border-bottom:1px solid #DDE1E5">
-        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#FFFFFF; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">04</span>
+      <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0; border-bottom:1px solid #D9D4CC">
+        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#F1EEE9; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">04</span>
         <div style="display:flex; flex-direction:column; gap:12px; padding-top:14px">
-          <h3 style="margin:0; font:800 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Construction</h3>
-          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">Our crews build. We manage the trades.</p>
+          <h3 style="margin:0; font:600 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">Construction</h3>
+          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Our crews build. We manage the trades.</p>
         </div>
       </li>
       <li style="display:grid; grid-template-columns:56px 1fr; gap:clamp(24px, 4vw, 56px); padding:48px 0 0">
-        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#FFFFFF; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">05</span>
+        <span style="width:56px; height:56px; border-radius:50%; border:1px solid #10264A; background:#F1EEE9; display:grid; place-items:center; font:600 14px Inter, system-ui, sans-serif; color:#10264A; position:relative; z-index:1">05</span>
         <div style="display:flex; flex-direction:column; gap:12px; padding-top:14px">
-          <h3 style="margin:0; font:800 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Handover &amp; Follow-Up</h3>
-          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#3A3F47; max-width:62ch">A final walkthrough, and we stay reachable.</p>
+          <h3 style="margin:0; font:600 clamp(22px, 2vw, 28px)/1.2 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">Handover &amp; Follow-Up</h3>
+          <p style="margin:0; font:400 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">A final walkthrough, and we stay reachable.</p>
         </div>
       </li>
     </ol>
 
-    <div data-reveal="1" style="border-top:1px solid #DDE1E5; padding-top:48px; display:flex; justify-content:flex-end">
-      <blockquote style="margin:0; max-width:560px; text-align:right; padding-right:20px; border-right:2px solid #10264A; font:italic 500 clamp(17px, 1.4vw, 21px)/1.5 Inter, system-ui, sans-serif; color:#101820; text-wrap:pretty">From the first site walk to the last punch item, it's the same team on your job.</blockquote>
+    <div data-reveal="1" style="border-top:1px solid #D9D4CC; padding-top:48px; display:flex; justify-content:flex-end">
+      <blockquote style="margin:0; max-width:560px; text-align:right; padding-right:20px; border-right:2px solid #10264A; font:italic 500 clamp(17px, 1.4vw, 21px)/1.5 Inter, system-ui, sans-serif; color:#10264A; text-wrap:pretty">From the first site walk to the last punch item, it's the same team on your job.</blockquote>
     </div>
   </div>
 </section>
@@ -279,14 +279,14 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
     <div data-reveal="1" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap:clamp(32px, 5vw, 80px); align-items:end">
       <div style="display:flex; flex-direction:column; gap:28px">
         <div style="display:inline-flex; flex-direction:column; gap:12px; align-self:flex-start">
-          <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#7A828C">Eleuthera &amp; the Out Islands</span>
-          <span style="display:block; height:1px; width:100%; min-width:88px; background:#DDE1E5"></span>
+          <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#626B7C">Eleuthera &amp; the Out Islands</span>
+          <span style="display:block; height:1px; width:100%; min-width:88px; background:#D9D4CC"></span>
         </div>
-        <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Where We Build</h2>
+        <h2 style="margin:0; font:600 clamp(30px, 3.1vw, 46px)/1.08 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A">Where We Build</h2>
       </div>
       <div style="display:flex; flex-direction:column; gap:20px">
         <p style="margin:0; font:italic 700 clamp(17px, 1.3vw, 19px)/1.6 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">Based in Palmetto Point. Building the length of Eleuthera.</p>
-        <p style="margin:0; font:700 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#101820; max-width:62ch">If it can be built on this island, we know what it takes.</p>
+        <p style="margin:0; font:700 clamp(16px, 1.15vw, 17px)/1.65 Inter, system-ui, sans-serif; color:#10264A; max-width:62ch">If it can be built on this island, we know what it takes.</p>
       </div>
     </div>
   </div>
@@ -297,11 +297,11 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 <!-- 10 FINAL CTA -->
 <section data-screen-label="Final CTA" style="position:relative; isolation:isolate; background:#10264A; overflow:hidden">
   <div style="position:relative; max-width:1240px; margin:0 auto; box-sizing:border-box; padding:clamp(96px, 12vw, 180px) 24px; display:flex; align-items:center; justify-content:space-between; gap:40px; flex-wrap:wrap">
-    <h2 style="margin:0; font:800 clamp(36px, 5vw, 72px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; max-width:14ch; text-wrap:pretty">Let's talk about your project.</h2>
+    <h2 style="margin:0; font:600 clamp(36px, 5vw, 72px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#FFFFFF; max-width:14ch; text-wrap:pretty">Let's talk about your project.</h2>
     <div style="position:relative">
       <!-- The ODS logo roof at full scale, pinned to the button so it always sits under the peak. -->
       <svg aria-hidden="true" viewBox="0 0 3600 1600" width="3600" height="1600" style="position:absolute; z-index:-1; left:50%; top:50%; margin:-816px 0 0 -1800px; max-width:none; pointer-events:none"><path d="M1767,716L-245,-592L-290,-543L1747,727ZM1685,758L-381,-464L-425,-414L1664,768ZM1603,799L-513,-334L-556,-283L1581,809ZM1521,840L-641,-203L-683,-150L1498,851ZM1439,881L-765,-69L-806,-15L1415,892ZM1356,922L-886,66L-926,121L1333,934ZM1274,963L-1002,203L-1041,259L1250,975ZM1192,1004L-1115,341L-1152,398L1167,1017ZM1110,1045L-1223,481L-1259,539L1084,1058ZM1028,1086L-1327,621L-1362,680L1001,1099ZM946,1127L-1426,762L-1460,822L918,1141ZM864,1168L-1522,904L-1555,964L835,1182ZM781,1209L-1613,1047L-1645,1107L753,1224ZM699,1250L-1700,1189L-1730,1250L670,1265ZM1833,716L3845,-592L3890,-543L1853,727ZM1915,758L3981,-464L4025,-414L1936,768ZM1997,799L4113,-334L4156,-283L2019,809ZM2079,840L4241,-203L4283,-150L2102,851ZM2161,881L4365,-69L4406,-15L2185,892ZM2244,922L4486,66L4526,121L2267,934ZM2326,963L4602,203L4641,259L2350,975ZM2408,1004L4715,341L4752,398L2433,1017ZM2490,1045L4823,481L4859,539L2516,1058ZM2572,1086L4927,621L4962,680L2599,1099ZM2654,1127L5026,762L5060,822L2682,1141ZM2736,1168L5122,904L5155,964L2765,1182ZM2819,1209L5213,1047L5245,1107L2847,1224ZM2901,1250L5300,1189L5330,1250L2930,1265ZM1688,602L1800,676L1912,602L1938,616L1800,701L1662,616ZM1720,571L1800,624L1880,571L1906,585L1800,649L1694,585Z" fill="#1B3A6B" fill-opacity="0.62"></path></svg>
-      <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#FFFFFF; color:#10264A">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+      <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#F1EEE9; color:#10264A">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
     </div>
   </div>
 </section>
@@ -316,43 +316,43 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
         <img src="/brand/ods-logo-navy.svg" alt="" width="222" height="84" style="display:block; width:222px; height:auto">
       </a>
       <div style="display:flex; align-items:center; gap:clamp(20px, 3vw, 48px)">
-        <p style="margin:0; font:800 clamp(22px, 2.4vw, 34px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Your Vision, Built Right.</p>
+        <p style="margin:0; font:800 clamp(22px, 2.4vw, 34px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A">Your Vision, Built Right.</p>
         <button type="button" aria-label="Scroll to top" onClick="{{ scrollTop }}" style="width:64px; height:64px; flex:none; background:#10264A; border:none; color:#FFFFFF; display:grid; place-items:center; cursor:pointer; border-radius:2px" style-hover="background:#0B4A8F"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"></path></svg></button>
       </div>
     </div>
-    <div style="height:1px; background:#DDE1E5"></div>
+    <div style="height:1px; background:#D9D4CC"></div>
 
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:clamp(40px, 5vw, 72px)">
       <div style="display:flex; flex-direction:column; gap:20px">
-        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Contact</h3>
+        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Contact</h3>
         <a href="tel:+12424708131" style="font:800 clamp(30px, 3vw, 44px)/1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none">(242) 470-8131</a>
-        <a href="mailto:info@odsconstruction.com" style="font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">info@odsconstruction.com</a>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">Palmetto Point<br>Eleuthera, The Bahamas</p>
+        <a href="mailto:info@odsconstruction.com" style="font:400 16px/1.6 Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">info@odsconstruction.com</a>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#10264A">Palmetto Point<br>Eleuthera, The Bahamas</p>
       </div>
       <nav aria-label="Footer" style="display:flex; flex-direction:column; gap:20px">
-        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Links</h3>
+        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Links</h3>
         <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px">
-          <li><a href="/services" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Services</a></li>
-          <li><a href="/process" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Process</a></li>
-          <li><a href="/about" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">About</a></li>
-          <li><a href="/contact" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Contact</a></li>
+          <li><a href="/services" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Services</a></li>
+          <li><a href="/process" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Process</a></li>
+          <li><a href="/about" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">About</a></li>
+          <li><a href="/contact" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Contact</a></li>
         </ul>
       </nav>
       <div style="display:flex; flex-direction:column; gap:20px">
-        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Request an estimate</h3>
+        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Request an estimate</h3>
           <form onSubmit="{{ submitForm }}" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" aria-label="Request an estimate" style="display:flex; flex-direction:column; gap:12px">
             <input type="hidden" name="access_key" value="8227352e-a23a-4315-9f9c-0b994e7a7518">
             <input type="hidden" name="subject" value="New estimate request, ODS Construction website">
             <input type="hidden" name="from_name" value="ODS Construction Website">
             <input type="hidden" name="redirect" value="https://www.odsconstruction.com/thank-you">
             <label for="f-name" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Name</label>
-            <input id="f-name" name="name" type="text" required placeholder="Name" autocomplete="name" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-name" name="name" type="text" required placeholder="Name" autocomplete="name" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9">
             <label for="f-email" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Email</label>
-            <input id="f-email" name="email" type="email" required placeholder="Email" autocomplete="email" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-email" name="email" type="email" required placeholder="Email" autocomplete="email" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9">
             <label for="f-phone" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Phone</label>
-            <input id="f-phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9">
             <label for="f-type" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Project type</label>
-            <select id="f-type" name="projectType" required defaultValue="" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF; appearance:auto">
+            <select id="f-type" name="projectType" required defaultValue="" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9; appearance:auto">
               <option value="" disabled>Project type</option>
               <option value="New Construction">New Construction</option>
               <option value="Renovation">Renovation</option>
@@ -362,15 +362,15 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
               <option value="Other">Other</option>
             </select>
             <label for="f-message" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Message</label>
-            <textarea id="f-message" name="message" rows="4" placeholder="Message" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px/1.5 Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF; resize:vertical"></textarea>
+            <textarea id="f-message" name="message" rows="4" placeholder="Message" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px/1.5 Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9; resize:vertical"></textarea>
             <sc-if value="{{ sendFailed }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0; font:400 14px/1.4 Inter, system-ui, sans-serif; color:#C4302B">Something went wrong. Please try again, call (242) 470-8131 or email info@odsconstruction.com.</p></sc-if>
             <button type="submit" disabled="{{ sending }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:#10264A; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border:none; border-radius:2px; cursor:pointer; margin-top:4px" style-hover="background:#0B4A8F"><span style="display:{{ idleLabel }}">Send request</span><span hidden="{{ busyLabelHidden }}">Sending…</span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></button>
           </form>
       </div>
     </div>
 
-    <div style="height:1px; background:#DDE1E5"></div>
-    <p style="margin:0; text-align:center; font:400 13px Inter, system-ui, sans-serif; color:#7A828C">© 2026 ODS Construction. All rights reserved.</p>
+    <div style="height:1px; background:#D9D4CC"></div>
+    <p style="margin:0; text-align:center; font:400 13px Inter, system-ui, sans-serif; color:#626B7C">© 2026 ODS Construction. All rights reserved.</p>
   </div>
 </footer>
 
@@ -459,9 +459,9 @@ class Component extends DCLogic {
       isMobileNav: !isDesktopNav,
       menuOpen,
       toggleMenu: () => this.setState((s) => ({ menuOpen: !s.menuOpen })),
-      headerBg: menuOpen || scrolled ? '#FFFFFF' : 'transparent',
+      headerBg: menuOpen || scrolled ? '#F1EEE9' : 'transparent',
       headerFg: menuOpen || scrolled ? '#10264A' : '#FFFFFF',
-      headerShadow: scrolled ? '0 1px 0 #DDE1E5' : '0 1px 0 rgba(221,225,229,0)',
+      headerShadow: scrolled ? '0 1px 0 #D9D4CC' : '0 1px 0 rgba(221,225,229,0)',
       ringRef: this.ringRef,
       showBadge: (this.props.showBadge ?? true) && vw >= 1024 && !menuOpen && scrolled,
       sending,

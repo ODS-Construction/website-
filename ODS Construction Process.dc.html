@@ -27,7 +27,7 @@
 <style>
 html { scroll-behavior: smooth; }
 html, body, #dc-root, .sc-host { height: auto; min-height: 100%; }
-body { margin: 0; background: #FFFFFF; color: #3A3F47; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: #F1EEE9; color: #10264A; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
@@ -74,16 +74,16 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
 </header>
 
 <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
-  <div role="dialog" aria-label="Menu" style="position:fixed; inset:0; z-index:60; background:#FFFFFF; display:flex; flex-direction:column; padding:24px">
+  <div role="dialog" aria-label="Menu" style="position:fixed; inset:0; z-index:60; background:#F1EEE9; display:flex; flex-direction:column; padding:24px">
     <div style="display:flex; justify-content:space-between; align-items:center; height:40px">
       <span style="display:flex; align-items:center; gap:10px; color:#10264A"><img src="/brand/ods-icon-navy.svg" alt="" width="53" height="28" style="display:block; width:53px; height:28px"><span style="font: 800 30px/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em">ODS</span></span>
-      <button type="button" aria-label="Close menu" onClick="{{ toggleMenu }}" style="background:none; border:none; cursor:pointer; color:#101820; font:600 15px Inter, system-ui, sans-serif; min-width:44px; min-height:44px">Close</button>
+      <button type="button" aria-label="Close menu" onClick="{{ toggleMenu }}" style="background:none; border:none; cursor:pointer; color:#10264A; font:600 15px Inter, system-ui, sans-serif; min-width:44px; min-height:44px">Close</button>
     </div>
     <nav aria-label="Primary" style="display:flex; flex-direction:column; gap:8px; margin-top:48px">
-      <a href="/services" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Services</a>
-      <a href="/process" aria-current="page" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Process</a>
-      <a href="/about" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">About</a>
-      <a href="/contact" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Contact</a>
+      <a href="/services" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Services</a>
+      <a href="/process" aria-current="page" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Process</a>
+      <a href="/about" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">About</a>
+      <a href="/contact" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Contact</a>
     </nav>
     <a href="#contact" onClick="{{ toggleMenu }}" style="margin-top:auto; display:inline-flex; align-items:center; justify-content:center; gap:12px; background:#10264A; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none">Request an estimate</a>
   </div>
@@ -96,7 +96,7 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
   <div style="display:grid; grid-template-columns: {{ splitCols }}; min-height:max(480px, 55vh)">
     <div style="display:flex; flex-direction:column; justify-content:center; gap:28px; padding:clamp(64px, 8vw, 96px) clamp(32px, 5vw, 80px) clamp(64px, 8vw, 96px) max(24px, calc((100vw - 1240px) / 2)); box-sizing:border-box">
       <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.7)">Our process</span>
-      <h1 style="margin:0; font:800 clamp(40px, 5.5vw, 76px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF">How a job runs</h1>
+      <h1 style="margin:0; font:600 clamp(40px, 5.5vw, 76px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#FFFFFF">How a job runs</h1>
       <p style="margin:0; max-width:480px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">Five stages, every job. You always know what's next.</p>
     </div>
   </div>
@@ -105,74 +105,74 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
 <!-- 2 INTRO -->
 <section data-screen-label="Intro" style="padding:clamp(72px, 9vw, 140px) 0">
   <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 24px; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap:clamp(32px, 5vw, 80px); align-items:start">
-    <h2 style="margin:0; font:800 clamp(34px, 4.5vw, 64px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Why we do it this way</h2>
+    <h2 style="margin:0; font:600 clamp(30px, 3.1vw, 46px)/1.08 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Why we do it this way</h2>
     <div style="display:flex; flex-direction:column; gap:24px; max-width:640px">
-      <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#3A3F47">Nothing gets ordered, poured or closed up before you know what it costs and why.</p>
+      <p style="margin:0; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#10264A">Nothing gets ordered, poured or closed up before you know what it costs and why.</p>
       </div>
   </div>
 </section>
 
 <!-- 3 STAGE 01 -->
-<section id="stage-01" data-screen-label="01 Site Visit & Scope" style="position:relative; background:#FFFFFF; padding:clamp(72px, 9vw, 140px) 0">
-  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#DDE1E5"></div>
+<section id="stage-01" data-screen-label="01 Site Visit & Scope" style="position:relative; background:#F1EEE9; padding:clamp(72px, 9vw, 140px) 0">
+  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#D9D4CC"></div>
   <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 {{ stagePadLeft }}; position:relative">
     <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:calc(max(24px, calc((100vw - 1240px) / 2)) - 5px); top:clamp(24px, 3vw, 49px); width:11px; height:11px; background:#10264A"></div>
     <div style="position:relative; display:flex; flex-direction:column; gap:28px">
-      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:800 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">01</span>
-      <h2 style="position:relative; margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Site Visit &amp; Scope</h2>
-      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">We walk the property with you. No charge, no obligation.</p>
+      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:600 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">01</span>
+      <h2 style="position:relative; margin:0; font:600 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Site Visit &amp; Scope</h2>
+      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#10264A">We walk the property with you. No charge, no obligation.</p>
     </div>
   </div>
 </section>
 
 <!-- 4 STAGE 02 -->
 <section id="stage-02" data-screen-label="02 The Written Estimate" style="position:relative; background:#EFF2F4; padding:clamp(72px, 9vw, 140px) 0">
-  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#DDE1E5"></div>
+  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#D9D4CC"></div>
   <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 {{ stagePadLeft }}; position:relative">
     <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:calc(max(24px, calc((100vw - 1240px) / 2)) - 5px); top:clamp(24px, 3vw, 49px); width:11px; height:11px; background:#10264A"></div>
     <div style="position:relative; display:flex; flex-direction:column; gap:28px">
-      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:800 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">02</span>
-      <h2 style="position:relative; margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">The Written Estimate</h2>
-      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">Scope and exclusions in writing, materials costed delivered.</p>
+      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:600 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">02</span>
+      <h2 style="position:relative; margin:0; font:600 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">The Written Estimate</h2>
+      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#10264A">Scope and exclusions in writing, materials costed delivered.</p>
     </div>
   </div>
 </section>
 
 <!-- 5 STAGE 03 -->
-<section id="stage-03" data-screen-label="03 Procurement & Scheduling" style="position:relative; background:#FFFFFF; padding:clamp(72px, 9vw, 140px) 0">
-  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#DDE1E5"></div>
+<section id="stage-03" data-screen-label="03 Procurement & Scheduling" style="position:relative; background:#F1EEE9; padding:clamp(72px, 9vw, 140px) 0">
+  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#D9D4CC"></div>
   <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 {{ stagePadLeft }}; position:relative">
     <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:calc(max(24px, calc((100vw - 1240px) / 2)) - 5px); top:clamp(24px, 3vw, 49px); width:11px; height:11px; background:#10264A"></div>
     <div style="position:relative; display:flex; flex-direction:column; gap:28px">
-      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:800 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">03</span>
-      <h2 style="position:relative; margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Procurement &amp; Scheduling</h2>
-      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">Long-lead items ordered first, before a shovel moves.</p>
+      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:600 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">03</span>
+      <h2 style="position:relative; margin:0; font:600 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Procurement &amp; Scheduling</h2>
+      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#10264A">Long-lead items ordered first, before a shovel moves.</p>
     </div>
   </div>
 </section>
 
 <!-- 6 STAGE 04 -->
 <section id="stage-04" data-screen-label="04 Construction" style="position:relative; background:#EFF2F4; padding:clamp(72px, 9vw, 140px) 0">
-  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#DDE1E5"></div>
+  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; bottom:0; width:1px; background:#D9D4CC"></div>
   <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 {{ stagePadLeft }}; position:relative">
     <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:calc(max(24px, calc((100vw - 1240px) / 2)) - 5px); top:clamp(24px, 3vw, 49px); width:11px; height:11px; background:#10264A"></div>
     <div style="position:relative; display:flex; flex-direction:column; gap:28px">
-      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:800 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">04</span>
-      <h2 style="position:relative; margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Construction</h2>
-      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">Our crews build. We manage the trades. You get updates.</p>
+      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:600 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">04</span>
+      <h2 style="position:relative; margin:0; font:600 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Construction</h2>
+      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#10264A">Our crews build. We manage the trades. You get updates.</p>
     </div>
   </div>
 </section>
 
 <!-- 7 STAGE 05 -->
-<section id="stage-05" data-screen-label="05 Handover & After" style="position:relative; background:#FFFFFF; padding:clamp(72px, 9vw, 140px) 0">
-  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; height:calc(clamp(72px, 9vw, 140px) + clamp(24px, 3vw, 49px)); width:1px; background:#DDE1E5"></div>
+<section id="stage-05" data-screen-label="05 Handover & After" style="position:relative; background:#F1EEE9; padding:clamp(72px, 9vw, 140px) 0">
+  <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:max(24px, calc((100vw - 1240px) / 2)); top:0; height:calc(clamp(72px, 9vw, 140px) + clamp(24px, 3vw, 49px)); width:1px; background:#D9D4CC"></div>
   <div data-reveal="1" style="max-width:1240px; margin:0 auto; box-sizing:border-box; padding:0 clamp(24px, calc((100vw - 1280px) * 1000), 180px) 0 {{ stagePadLeft }}; position:relative">
     <div aria-hidden="true" style="display: {{ connDisplay }}; position:absolute; left:calc(max(24px, calc((100vw - 1240px) / 2)) - 5px); top:clamp(24px, 3vw, 49px); width:11px; height:11px; background:#10264A"></div>
     <div style="position:relative; display:flex; flex-direction:column; gap:28px">
-      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:800 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">05</span>
-      <h2 style="position:relative; margin:0; font:800 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-wrap:pretty">Handover &amp; After</h2>
-      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">A final walkthrough, the manuals, and we stay reachable.</p>
+      <span aria-hidden="true" style="display:block; margin:0 0 -16px -6px; font:600 clamp(64px, 8vw, 120px)/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.04em; color:#CDD3D9; user-select:none">05</span>
+      <h2 style="position:relative; margin:0; font:600 clamp(36px, 4.6vw, 66px)/1.02 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#10264A; text-wrap:pretty">Handover &amp; After</h2>
+      <p style="position:relative; margin:0; max-width:720px; font:400 19px/1.6 Inter, system-ui, sans-serif; color:#10264A">A final walkthrough, the manuals, and we stay reachable.</p>
     </div>
   </div>
 </section>
@@ -181,13 +181,13 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
 <section data-screen-label="Final CTA" style="position:relative; isolation:isolate; background:#10264A; overflow:hidden">
   <div style="position:relative; max-width:1240px; margin:0 auto; box-sizing:border-box; padding:clamp(96px, 12vw, 180px) clamp(24px, calc((100vw - 1280px) * 1000), 180px) clamp(96px, 12vw, 180px) 24px; display:flex; align-items:center; justify-content:space-between; gap:48px; flex-wrap:wrap">
     <div style="display:flex; flex-direction:column; gap:24px; max-width:640px">
-      <h2 style="margin:0; font:800 clamp(36px, 5vw, 72px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Ready to start?</h2>
+      <h2 style="margin:0; font:600 clamp(36px, 5vw, 72px)/1.05 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#FFFFFF; text-wrap:pretty">Ready to start?</h2>
       <p style="margin:0; max-width:560px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">Stage one is a conversation and a walk around the property. It costs nothing and commits you to nothing.</p>
     </div>
     <div style="position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:20px">
       <!-- The ODS logo roof at full scale, pinned to the button so it always sits under the peak. -->
       <svg aria-hidden="true" viewBox="0 0 3600 1600" width="3600" height="1600" style="position:absolute; z-index:-1; left:50%; top:50%; margin:-816px 0 0 -1800px; max-width:none; pointer-events:none"><path d="M1767,716L-245,-592L-290,-543L1747,727ZM1685,758L-381,-464L-425,-414L1664,768ZM1603,799L-513,-334L-556,-283L1581,809ZM1521,840L-641,-203L-683,-150L1498,851ZM1439,881L-765,-69L-806,-15L1415,892ZM1356,922L-886,66L-926,121L1333,934ZM1274,963L-1002,203L-1041,259L1250,975ZM1192,1004L-1115,341L-1152,398L1167,1017ZM1110,1045L-1223,481L-1259,539L1084,1058ZM1028,1086L-1327,621L-1362,680L1001,1099ZM946,1127L-1426,762L-1460,822L918,1141ZM864,1168L-1522,904L-1555,964L835,1182ZM781,1209L-1613,1047L-1645,1107L753,1224ZM699,1250L-1700,1189L-1730,1250L670,1265ZM1833,716L3845,-592L3890,-543L1853,727ZM1915,758L3981,-464L4025,-414L1936,768ZM1997,799L4113,-334L4156,-283L2019,809ZM2079,840L4241,-203L4283,-150L2102,851ZM2161,881L4365,-69L4406,-15L2185,892ZM2244,922L4486,66L4526,121L2267,934ZM2326,963L4602,203L4641,259L2350,975ZM2408,1004L4715,341L4752,398L2433,1017ZM2490,1045L4823,481L4859,539L2516,1058ZM2572,1086L4927,621L4962,680L2599,1099ZM2654,1127L5026,762L5060,822L2682,1141ZM2736,1168L5122,904L5155,964L2765,1182ZM2819,1209L5213,1047L5245,1107L2847,1224ZM2901,1250L5300,1189L5330,1250L2930,1265ZM1688,602L1800,676L1912,602L1938,616L1800,701L1662,616ZM1720,571L1800,624L1880,571L1906,585L1800,649L1694,585Z" fill="#1B3A6B" fill-opacity="0.62"></path></svg>
-      <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#FFFFFF; color:#10264A">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+      <a href="#contact" style="display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#F1EEE9; color:#10264A">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
       <a href="tel:+12424708131" style="font:500 16px/1.4 Inter, system-ui, sans-serif; color:#FFFFFF; text-decoration:underline; text-underline-offset:4px" style-hover="color:#FFFFFF; opacity:0.85">Or call (242) 470-8131</a>
     </div>
   </div>
@@ -203,43 +203,43 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
         <img src="/brand/ods-logo-navy.svg" alt="" width="222" height="84" style="display:block; width:222px; height:auto">
       </a>
       <div style="display:flex; align-items:center; gap:clamp(20px, 3vw, 48px)">
-        <p style="margin:0; font:800 clamp(22px, 2.4vw, 34px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Your Vision, Built Right.</p>
+        <p style="margin:0; font:800 clamp(22px, 2.4vw, 34px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A">Your Vision, Built Right.</p>
         <button type="button" aria-label="Scroll to top" onClick="{{ scrollTop }}" style="width:64px; height:64px; flex:none; background:#10264A; border:none; color:#FFFFFF; display:grid; place-items:center; cursor:pointer; border-radius:2px" style-hover="background:#0B4A8F"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"></path></svg></button>
       </div>
     </div>
-    <div style="height:1px; background:#DDE1E5"></div>
+    <div style="height:1px; background:#D9D4CC"></div>
 
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:clamp(40px, 5vw, 72px)">
       <div style="display:flex; flex-direction:column; gap:20px">
-        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Contact</h3>
+        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Contact</h3>
         <a href="tel:+12424708131" style="font:800 clamp(30px, 3vw, 44px)/1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none">(242) 470-8131</a>
-        <a href="mailto:info@odsconstruction.com" style="font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">info@odsconstruction.com</a>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">Palmetto Point<br>Eleuthera, The Bahamas</p>
+        <a href="mailto:info@odsconstruction.com" style="font:400 16px/1.6 Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">info@odsconstruction.com</a>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#10264A">Palmetto Point<br>Eleuthera, The Bahamas</p>
       </div>
       <nav aria-label="Footer" style="display:flex; flex-direction:column; gap:20px">
-        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Links</h3>
+        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Links</h3>
         <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px">
-          <li><a href="/services" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Services</a></li>
-          <li><a href="/process" aria-current="page" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Process</a></li>
-          <li><a href="/about" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">About</a></li>
-          <li><a href="/contact" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Contact</a></li>
+          <li><a href="/services" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Services</a></li>
+          <li><a href="/process" aria-current="page" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Process</a></li>
+          <li><a href="/about" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">About</a></li>
+          <li><a href="/contact" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Contact</a></li>
         </ul>
       </nav>
       <div style="display:flex; flex-direction:column; gap:20px">
-        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Request an estimate</h3>
+        <h3 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Request an estimate</h3>
           <form onSubmit="{{ submitForm }}" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" aria-label="Request an estimate" style="display:flex; flex-direction:column; gap:12px">
             <input type="hidden" name="access_key" value="8227352e-a23a-4315-9f9c-0b994e7a7518">
             <input type="hidden" name="subject" value="New estimate request, ODS Construction website">
             <input type="hidden" name="from_name" value="ODS Construction Website">
             <input type="hidden" name="redirect" value="https://www.odsconstruction.com/thank-you">
             <label for="f-name" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Name</label>
-            <input id="f-name" name="name" type="text" required placeholder="Name" autocomplete="name" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-name" name="name" type="text" required placeholder="Name" autocomplete="name" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9">
             <label for="f-email" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Email</label>
-            <input id="f-email" name="email" type="email" required placeholder="Email" autocomplete="email" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-email" name="email" type="email" required placeholder="Email" autocomplete="email" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9">
             <label for="f-phone" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Phone</label>
-            <input id="f-phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF">
+            <input id="f-phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9">
             <label for="f-type" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Project type</label>
-            <select id="f-type" name="projectType" required defaultValue="" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF; appearance:auto">
+            <select id="f-type" name="projectType" required defaultValue="" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9; appearance:auto">
               <option value="" disabled>Project type</option>
               <option value="New Construction">New Construction</option>
               <option value="Renovation">Renovation</option>
@@ -249,15 +249,15 @@ input::placeholder, textarea::placeholder { color: #7A828C; }
               <option value="Other">Other</option>
             </select>
             <label for="f-message" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)">Message</label>
-            <textarea id="f-message" name="message" rows="4" placeholder="Message" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #DDE1E5; border-radius:2px; font:400 16px/1.5 Inter, system-ui, sans-serif; color:#101820; background:#FFFFFF; resize:vertical"></textarea>
+            <textarea id="f-message" name="message" rows="4" placeholder="Message" style="width:100%; box-sizing:border-box; padding:14px 16px; border:1px solid #D9D4CC; border-radius:2px; font:400 16px/1.5 Inter, system-ui, sans-serif; color:#10264A; background:#F1EEE9; resize:vertical"></textarea>
             <sc-if value="{{ sendFailed }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0; font:400 14px/1.4 Inter, system-ui, sans-serif; color:#C4302B">Something went wrong. Please try again, call (242) 470-8131 or email info@odsconstruction.com.</p></sc-if>
             <button type="submit" disabled="{{ sending }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; background:#10264A; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border:none; border-radius:2px; cursor:pointer; margin-top:4px" style-hover="background:#0B4A8F"><span style="display:{{ idleLabel }}">Send request</span><span hidden="{{ busyLabelHidden }}">Sending…</span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></button>
           </form>
       </div>
     </div>
 
-    <div style="height:1px; background:#DDE1E5"></div>
-    <p style="margin:0; text-align:center; font:400 13px Inter, system-ui, sans-serif; color:#7A828C">© 2026 ODS Construction. All rights reserved.</p>
+    <div style="height:1px; background:#D9D4CC"></div>
+    <p style="margin:0; text-align:center; font:400 13px Inter, system-ui, sans-serif; color:#626B7C">© 2026 ODS Construction. All rights reserved.</p>
   </div>
 </footer>
 
@@ -362,10 +362,10 @@ class Component extends DCLogic {
       isMobileNav: !isDesktopNav,
       menuOpen,
       toggleMenu: () => this.setState((s) => ({ menuOpen: !s.menuOpen })),
-      headerBg: onNavy ? 'rgba(255,255,255,0)' : '#FFFFFF',
-      navColor: onNavy ? '#FFFFFF' : '#101820',
+      headerBg: onNavy ? 'rgba(255,255,255,0)' : '#F1EEE9',
+      navColor: onNavy ? '#FFFFFF' : '#10264A',
       brandColor: onNavy ? '#FFFFFF' : '#10264A',
-      headerShadow: scrolled ? '0 1px 0 #DDE1E5' : '0 1px 0 rgba(221,225,229,0)',
+      headerShadow: scrolled ? '0 1px 0 #D9D4CC' : '0 1px 0 rgba(221,225,229,0)',
       bandRef: this.bandRef,
       ringRef: this.ringRef,
       splitCols: '1fr',

@@ -27,7 +27,7 @@
 <style>
 html { scroll-behavior: smooth; }
 html, body, #dc-root, .sc-host { height: auto; min-height: 100%; }
-body { margin: 0; background: #FFFFFF; color: #3A3F47; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: #F1EEE9; color: #10264A; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: #10264A; }
 a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
@@ -68,16 +68,16 @@ a:hover { color: #0B4A8F; }
 </header>
 
 <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
-  <div role="dialog" aria-label="Menu" style="position:fixed; inset:0; z-index:60; background:#FFFFFF; display:flex; flex-direction:column; padding:24px">
+  <div role="dialog" aria-label="Menu" style="position:fixed; inset:0; z-index:60; background:#F1EEE9; display:flex; flex-direction:column; padding:24px">
     <div style="display:flex; justify-content:space-between; align-items:center; height:40px">
       <span style="display:flex; align-items:center; gap:10px; color:#10264A"><img src="/brand/ods-icon-navy.svg" alt="" width="53" height="28" style="display:block; width:53px; height:28px"><span style="font: 800 30px/0.9 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em">ODS</span></span>
-      <button type="button" aria-label="Close menu" onClick="{{ toggleMenu }}" style="background:none; border:none; cursor:pointer; color:#101820; font:600 15px Inter, system-ui, sans-serif; min-width:44px; min-height:44px">Close</button>
+      <button type="button" aria-label="Close menu" onClick="{{ toggleMenu }}" style="background:none; border:none; cursor:pointer; color:#10264A; font:600 15px Inter, system-ui, sans-serif; min-width:44px; min-height:44px">Close</button>
     </div>
     <nav aria-label="Primary" style="display:flex; flex-direction:column; gap:8px; margin-top:48px">
-      <a href="/services" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Services</a>
-      <a href="/process" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Process</a>
-      <a href="/about" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">About</a>
-      <a href="/contact" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820; text-decoration:none; padding:12px 0; border-bottom:1px solid #DDE1E5">Contact</a>
+      <a href="/services" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Services</a>
+      <a href="/process" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Process</a>
+      <a href="/about" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">About</a>
+      <a href="/contact" onClick="{{ toggleMenu }}" style="font:800 36px/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none; padding:12px 0; border-bottom:1px solid #D9D4CC">Contact</a>
     </nav>
     <a href="/" onClick="{{ toggleMenu }}" style="margin-top:auto; display:inline-flex; align-items:center; justify-content:center; gap:12px; background:#10264A; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none">Back to homepage</a>
   </div>
@@ -94,9 +94,9 @@ a:hover { color: #0B4A8F; }
       <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" style="stroke-width:2px; stroke-linecap:round; stroke-linejoin:round"><path d="M4 12l5 5L20 6"></path></svg>
     </div>
     <span style="font:600 12px Inter, system-ui, sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.7)">Request received</span>
-    <h1 style="margin:0; font:800 clamp(34px, 4.5vw, 56px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#FFFFFF; text-wrap:pretty">Thanks, we've got it.</h1>
+    <h1 style="margin:0; font:600 clamp(34px, 4.5vw, 56px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.03em; color:#FFFFFF; text-wrap:pretty">Thanks, we've got it.</h1>
     <p style="margin:0; max-width:480px; font:400 17px/1.65 Inter, system-ui, sans-serif; color:#FFFFFF">We'll be in touch shortly. If it's urgent, call <a href="tel:+12424708131" style="color:#FFFFFF; font-weight:600; text-decoration:underline; text-underline-offset:4px">(242) 470-8131</a>.</p>
-    <a href="/" style="margin-top:12px; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#FFFFFF; color:#10264A">Back to homepage</a>
+    <a href="/" style="margin-top:12px; display:inline-flex; align-items:center; gap:12px; background:transparent; color:#FFFFFF; padding:18px 32px; font:600 16px Inter, system-ui, sans-serif; border-radius:2px; text-decoration:none; border:1.5px solid #FFFFFF" style-hover="background:#F1EEE9; color:#10264A">Back to homepage</a>
   </div>
 </section>
 
@@ -110,32 +110,32 @@ a:hover { color: #0B4A8F; }
         <img src="/brand/ods-logo-navy.svg" alt="" width="222" height="84" style="display:block; width:222px; height:auto">
       </a>
       <div style="display:flex; align-items:center; gap:clamp(20px, 3vw, 48px)">
-        <p style="margin:0; font:800 clamp(22px, 2.4vw, 34px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#101820">Your Vision, Built Right.</p>
+        <p style="margin:0; font:800 clamp(22px, 2.4vw, 34px)/1.1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A">Your Vision, Built Right.</p>
         <button type="button" aria-label="Scroll to top" onClick="{{ scrollTop }}" style="width:64px; height:64px; flex:none; background:#10264A; border:none; color:#FFFFFF; display:grid; place-items:center; cursor:pointer; border-radius:2px" style-hover="background:#0B4A8F"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"></path></svg></button>
       </div>
     </div>
-    <div style="height:1px; background:#DDE1E5"></div>
+    <div style="height:1px; background:#D9D4CC"></div>
 
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:clamp(40px, 5vw, 72px)">
       <div style="display:flex; flex-direction:column; gap:20px">
-        <h2 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Contact</h2>
+        <h2 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Contact</h2>
         <a href="tel:+12424708131" style="font:800 clamp(30px, 3vw, 44px)/1 Manrope, Archivo, system-ui, sans-serif; letter-spacing:-0.02em; color:#10264A; text-decoration:none">(242) 470-8131</a>
-        <a href="mailto:info@odsconstruction.com" style="font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">info@odsconstruction.com</a>
-        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#3A3F47">Palmetto Point<br>Eleuthera, The Bahamas</p>
+        <a href="mailto:info@odsconstruction.com" style="font:400 16px/1.6 Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">info@odsconstruction.com</a>
+        <p style="margin:0; font:400 16px/1.6 Inter, system-ui, sans-serif; color:#10264A">Palmetto Point<br>Eleuthera, The Bahamas</p>
       </div>
       <nav aria-label="Footer" style="display:flex; flex-direction:column; gap:20px">
-        <h2 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#101820">Links</h2>
+        <h2 style="margin:0; font:600 15px Inter, system-ui, sans-serif; color:#10264A">Links</h2>
         <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px">
-          <li><a href="/services" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Services</a></li>
-          <li><a href="/process" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Process</a></li>
-          <li><a href="/about" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">About</a></li>
-          <li><a href="/contact" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#3A3F47; text-decoration:none" style-hover="color:#0B4A8F">Contact</a></li>
+          <li><a href="/services" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Services</a></li>
+          <li><a href="/process" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Process</a></li>
+          <li><a href="/about" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">About</a></li>
+          <li><a href="/contact" style="display:inline-block; padding:6px 0; margin:-6px 0; font:400 16px Inter, system-ui, sans-serif; color:#10264A; text-decoration:none" style-hover="color:#0B4A8F">Contact</a></li>
         </ul>
       </nav>
     </div>
 
-    <div style="height:1px; background:#DDE1E5"></div>
-    <p style="margin:0; text-align:center; font:400 13px Inter, system-ui, sans-serif; color:#7A828C">© 2026 ODS Construction. All rights reserved.</p>
+    <div style="height:1px; background:#D9D4CC"></div>
+    <p style="margin:0; text-align:center; font:400 13px Inter, system-ui, sans-serif; color:#626B7C">© 2026 ODS Construction. All rights reserved.</p>
   </div>
 </footer>
 
@@ -177,10 +177,10 @@ class Component extends DCLogic {
       isMobileNav: !isDesktopNav,
       menuOpen,
       toggleMenu: () => this.setState((s) => ({ menuOpen: !s.menuOpen })),
-      headerBg: onNavy ? 'rgba(255,255,255,0)' : '#FFFFFF',
-      navColor: onNavy ? '#FFFFFF' : '#101820',
+      headerBg: onNavy ? 'rgba(255,255,255,0)' : '#F1EEE9',
+      navColor: onNavy ? '#FFFFFF' : '#10264A',
       brandColor: onNavy ? '#FFFFFF' : '#10264A',
-      headerShadow: scrolled ? '0 1px 0 #DDE1E5' : '0 1px 0 rgba(221,225,229,0)',
+      headerShadow: scrolled ? '0 1px 0 #D9D4CC' : '0 1px 0 rgba(221,225,229,0)',
       bandRef: this.bandRef,
       scrollTop: () => window.scrollTo({ top: 0, behavior: 'smooth' }),
     };
