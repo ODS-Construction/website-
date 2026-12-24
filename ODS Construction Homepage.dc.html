@@ -17,12 +17,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ODS Construction">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://www.odsconstruction.com/images/og-share.jpg">
+<meta property="og:image" content="https://www.odsconstruction.com/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rendering of an ODS hillside home in Eleuthera">
+<meta property="og:image:alt" content="ODS Construction logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.odsconstruction.com/images/og-share.jpg">
+<meta name="twitter:image" content="https://www.odsconstruction.com/images/og-card.jpg">
 <meta name="twitter:description" content="Custom homes, renovations, additions and swimming pools in Eleuthera, The Bahamas. Owner-led, on the island since 2000. Your Vision, Built Right.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/site.webmanifest">
@@ -38,39 +38,33 @@ a:hover { color: #0B4A8F; }
 :focus-visible { outline: 2px solid #0B4A8F; outline-offset: 3px; }
 input::placeholder, textarea::placeholder { color: #7A828C; }
 .site-header { position: fixed; inset: 0 0 auto 0; z-index: 40; transition: background 300ms ease, color 300ms ease, box-shadow 300ms ease; }
-.hero { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 640px; background: #94B0D9; overflow: hidden; }
+.hero { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 640px; background: #10264A; overflow: hidden; }
 main > section:not(.hero) { position: relative; z-index: 1; background-color: #FFFFFF; }
-/* The stage keeps the photo's shape, so the lettering meets the roof at the same point on every screen. */
-.hero-stage { position: absolute; top: 14vh; top: 14svh; top: clamp(2svh, calc(14svh - (100vw - 178svh) * 0.25), 14svh); left: 50%; width: max(100%, 178vh); width: max(100%, 178svh); aspect-ratio: 2400 / 1352; transform: translateX(-50%); container-type: inline-size; }
-.hero-stage img { position: absolute; top: 0; left: 0; display: block; width: 100%; height: auto; }
-.hero-stage::after { content: ""; position: absolute; top: -2px; left: 0; right: 0; height: 18%; z-index: 1; background: linear-gradient(#94B0D9, rgba(148,176,217,0)); }
-.hero-title { position: absolute; z-index: 2; left: 50%; bottom: calc(100% - 18.3cqw); transform: translateX(-50%); margin: 0; color: #FFFFFF; font-family: Manrope, Archivo, system-ui, sans-serif; font-weight: 800; white-space: nowrap; animation: heroRise 1100ms 150ms cubic-bezier(.2,.7,.2,1) both; }
-.hero-title small { display: block; padding-left: 0.3em; margin-bottom: -0.2em; font-size: clamp(18px, 1.8vw, 30px); letter-spacing: -0.01em; }
-.hero-title span:not(.hero-kicker) { display: block; font-size: min(14cqw, 15.6vw); line-height: 1; letter-spacing: -0.055em; padding-right: 0.055em; text-transform: uppercase; }
-.hero-front { z-index: 3; }
-.hero-bar { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding: 160px clamp(20px, 2vw, 28px) 28px; background: linear-gradient(rgba(9,22,46,0), rgba(9,22,46,0.62) 55%, rgba(9,22,46,0.88)); color: #FFFFFF; }
+.hero-stage { position: absolute; inset: 0 0 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; container-type: inline-size; }
+/* Two roof lines at the logo's 1:2 pitch, sitting over the headline like the roof in the mark. */
+.hero-roof { display: block; width: min(56cqw, 76svh); height: auto; margin-bottom: clamp(20px, 4svh, 44px); fill: none; stroke: #FFFFFF; stroke-width: 6; }
+.hero-title { margin: 0; color: #FFFFFF; font-family: Manrope, Archivo, system-ui, sans-serif; font-weight: 800; text-align: center; white-space: nowrap; animation: heroRise 1100ms 150ms cubic-bezier(.2,.7,.2,1) both; }
+.hero-title small { display: block; margin-bottom: -0.1em; font-size: clamp(18px, 1.8vw, 30px); letter-spacing: -0.01em; }
+.hero-title span:not(.hero-kicker) { display: block; font-size: min(14cqw, 26svh); line-height: 1; letter-spacing: -0.055em; padding-right: 0.055em; text-transform: uppercase; }
+.hero-bar { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding: 0 clamp(20px, 2vw, 28px) 28px; color: #FFFFFF; }
 .hero-bar p { margin: 0; font: 700 clamp(17px, 1.6vw, 24px)/1.4 Manrope, Archivo, system-ui, sans-serif; }
-.hero-bar .hero-tag { display: block; margin-top: 10px; font: 500 12px/1.4 Inter, system-ui, sans-serif; color: rgba(255,255,255,0.76); }
 .hero-cta { flex: none; display: inline-flex; align-items: center; gap: 12px; background: #FFFFFF; color: #10264A; padding: 19px 34px; border-radius: 2px; font: 600 16px Inter, system-ui, sans-serif; text-decoration: none; }
 .hero-cta:hover { background: #DDE1E5; color: #10264A; }
 @keyframes heroRise { from { opacity: 0; translate: 0 56px; } to { opacity: 1; translate: 0 0; } }
 .hero-kicker, .hero-bar .hero-call { display: none; }
 @media (max-width: 899px) {
   /* One screen: headline in the sky, house filling the rest, both actions under the thumb. */
-  .hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; background: #88A8D6; }
-  .hero-stage { top: auto; bottom: 0; width: max(100%, calc((100vh - 190px) * 0.8)); width: max(100%, calc((100svh - 190px) * 0.8)); aspect-ratio: 1080 / 1351; }
-  .hero-stage::after { background: linear-gradient(#88A8D6, rgba(136,168,214,0)); }
-  .hero-title { bottom: calc(100% - 33.4cqw); text-align: center; }
-  .hero-title small { padding-left: 0; margin-bottom: 0; font-size: 24px; }
-  .hero-title span:not(.hero-kicker) { font-size: min(16.4cqw, 16.6vw); }
-  .hero-title .hero-kicker { display: block; margin-bottom: 14px; font: 600 14px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; text-transform: none; color: #10264A; }
+  .hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; }
+  .hero-stage { inset: 0 0 150px; }
+  .hero-roof { width: 72cqw; stroke-width: 9; }
+  .hero-title small { margin-bottom: 0; font-size: 24px; }
+  .hero-title span:not(.hero-kicker) { font-size: 16.4cqw; }
+  .hero-title .hero-kicker { display: block; margin-bottom: 14px; font: 600 14px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; text-transform: none; color: rgba(255,255,255,0.8); }
   .hero-bar { flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 10px; padding: 0 16px 20px; padding-bottom: max(20px, env(safe-area-inset-bottom)); background: none; }
-  .hero-bar p { flex: 0 0 100%; text-align: center; }
-  .hero-desc, .hero-bar br { display: none; }
-  .hero-bar .hero-tag { display: inline-block; margin: 0; padding: 4px 10px; border-radius: 99px; background: rgba(9,22,46,0.7); color: #FFFFFF; font-size: 11px; }
+  .hero-bar p { display: none; }
   .hero-bar .hero-call { display: inline-flex; justify-content: center; background: #10264A; color: #FFFFFF; padding: 18px 26px; }
   .hero-bar .hero-cta { flex: 1; justify-content: center; padding: 17px 12px; white-space: nowrap; }
-  .hero-bar .hero-call { flex: 0 0 72px; padding: 17px 0; }
+  .hero-bar .hero-call { flex: 0 0 72px; padding: 17px 0; border: 1px solid rgba(255,255,255,0.6); }
   .hero-bar .hero-cta:not(.hero-call) { gap: 8px; font-size: 15px; padding-left: 8px; padding-right: 8px; min-width: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .hero-title { animation: none; } }
@@ -131,18 +125,11 @@ main > section:not(.hero) { position: relative; z-index: 1; background-color: #F
 <!-- 1 HERO -->
 <section id="top" class="hero" data-screen-label="Hero">
   <div class="hero-stage">
-    <picture>
-      <source media="(max-width: 899px)" srcset="/images/hero-phone.webp" type="image/webp">
-      <img src="/images/hero-desktop.webp" width="2400" height="1352" alt="Rendering of an ODS hillside home in Eleuthera, with white stucco walls and wood soffits" fetchpriority="high">
-    </picture>
+    <svg class="hero-roof" aria-hidden="true" viewBox="0 0 800 260"><path d="M10 200L400 5L790 200M10 250L400 55L790 250"></path></svg>
     <h1 class="hero-title"><span class="hero-kicker">Homes, renovations and pools · Since 2000</span> <small>We build</small> <span>Eleuthera</span></h1>
-    <picture>
-      <source media="(max-width: 899px)" srcset="/images/hero-phone-front.webp" type="image/webp">
-      <img class="hero-front" src="/images/hero-desktop-front.webp" width="2400" height="676" alt="">
-    </picture>
   </div>
   <div class="hero-bar">
-    <p><span class="hero-desc">Homes, renovations and pools.<br>Family-run since 2000.</span><span class="hero-tag">Rendering of an ODS build in progress, Eleuthera</span></p>
+    <p><span class="hero-desc">Homes, renovations and pools.<br>Family-run since 2000.</span></p>
     <a href="tel:+12424708131" class="hero-cta hero-call">Call</a>
     <a href="#contact" class="hero-cta">Request an estimate <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" style="stroke-width:1.5px; stroke-linecap:round; stroke-linejoin:round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
   </div>
